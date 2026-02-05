@@ -1,0 +1,836 @@
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:Error occurred: File serverKey.json was not found.
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:Error occurred: File serverKey.json was not found.
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:Error occurred: File serverKey.json was not found.
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:Error occurred: File serverKey.json was not found.
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:Error occurred: File serverKey.json was not found.
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 98d32b64-4307-407a-ae48-11288dc8594a
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: b705290b-3a38-4d0e-9ee3-e3943f30808e
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: b3c7ee0c-20f2-4b71-bad2-1258a7745967
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: b11816cc-45a8-4eed-bf4a-a259eed16d62
+
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 059ed7e8-118c-4e05-8503-defd204092e3
+
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 2cc9a788-ce46-4483-a7aa-10c62dc6e972
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: d5ab6418-531d-4201-9144-4fc51ae232e7
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: cd6dd69f-2c21-477c-927a-6e5f589e2114
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: a215f8cc-2512-424d-ba9b-c839cfea7ed4
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 547f635a-e994-4003-b187-d5de2b875ebc
+
+DEBUG:asyncio:Using proactor: IocpProactor
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: dd8b50d3-40a3-4e8b-b228-085593719550
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: d4e9404c-e274-4b8d-b0de-45c7134b7b17
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 816b4d8a-db9a-451b-b3b8-152ea0bbf8be
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: f9c4f699-71c2-4f5f-9155-a18f59ee46d8
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: c36a9e79-b84f-4bd4-9473-9d07c410ae82
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 5f52b220-fb91-4174-b71f-1d004308fe89
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 219facaa-78b2-4c45-981a-22f3c4c8e34b
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 811dc086-c0dc-448a-8fda-bbcc05a72a22
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 0eaaf2e4-a612-446c-8458-1db0436248bf
+
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): genai-qdrantdb.miraclesoft.com:443
+ERROR:root:Error occurred in similar_search_with_filetype: HTTPSConnectionPool(host='genai-qdrantdb.miraclesoft.com', port=443): Max retries exceeded with url: /collections/Choose%20Folder/points/search (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1006)')))
+ERROR:root:An error occurred in Main_questionEmbedding: argument of type 'NoneType' is not iterable
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 2032bee4-ff71-4ba3-939c-e805dc0afd95
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: aa9b472d-ae7a-4197-9ebe-40651b586376
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 7c962965-9ada-4ccf-b94b-19ac2d99b981
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: f80c821a-3e75-4b43-b6ab-a37e5dd4a068
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: f8374fbe-1d4f-49b8-af74-7a6bcaf57a62
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 9afdf2c1-1550-4398-9764-d6f5219a57d2
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: bf522f4c-e673-4df5-8530-886ee4fcc2fd
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 29cb9f7c-95ce-4716-b7e3-0e6be35ce814
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 1298a580-7ac5-4a19-99bf-8eaa7e9dc64d
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 897c902f-1ed8-4cff-874d-563f3cfd9e83
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: de75759b-402e-4ff6-b494-e757fc472131
+
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): genai-qdrantdb.miraclesoft.com:443
+ERROR:root:Error occurred in similar_search_in_all_files: HTTPSConnectionPool(host='genai-qdrantdb.miraclesoft.com', port=443): Max retries exceeded with url: /collections/Choose%20Folder/points/search (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1006)')))
+ERROR:root:An error occurred in Main_questionEmbedding: argument of type 'NoneType' is not iterable
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 6caab58b-7e48-4ac1-a0b6-f0ebe3a2ad1c
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 649ab57c-d2da-49af-8877-673e770d7636
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: a177b5d5-a3c8-4701-99fd-c27e2f0e43c1
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: c2f607a7-47e5-41c4-a558-cae314704d9f
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: bbe31a2e-276c-40df-aae8-aab728c37602
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 7b1a44d4-3a82-4f8a-a937-8c182e8c6468
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: b74f0d34-7b90-4bd1-b7ca-4cff9fc8e5ef
+
+DEBUG:multipart.multipart:Calling on_part_begin with no data
+DEBUG:multipart.multipart:Calling on_header_field with data[42:61]
+DEBUG:multipart.multipart:Calling on_header_value with data[63:91]
+DEBUG:multipart.multipart:Calling on_header_end with no data
+DEBUG:multipart.multipart:Calling on_headers_finished with no data
+DEBUG:multipart.multipart:Calling on_part_data with data[95:99]
+DEBUG:multipart.multipart:Calling on_part_end with no data
+DEBUG:multipart.multipart:Calling on_part_begin with no data
+DEBUG:multipart.multipart:Calling on_header_field with data[143:162]
+DEBUG:multipart.multipart:Calling on_header_value with data[164:186]
+DEBUG:multipart.multipart:Calling on_header_end with no data
+DEBUG:multipart.multipart:Calling on_headers_finished with no data
+DEBUG:multipart.multipart:Calling on_part_data with data[190:214]
+DEBUG:multipart.multipart:Calling on_part_end with no data
+DEBUG:multipart.multipart:Calling on_part_begin with no data
+DEBUG:multipart.multipart:Calling on_header_field with data[258:277]
+DEBUG:multipart.multipart:Calling on_header_value with data[279:308]
+DEBUG:multipart.multipart:Calling on_header_end with no data
+DEBUG:multipart.multipart:Calling on_headers_finished with no data
+DEBUG:multipart.multipart:Calling on_part_data with data[312:325]
+DEBUG:multipart.multipart:Calling on_part_end with no data
+DEBUG:multipart.multipart:Calling on_part_begin with no data
+DEBUG:multipart.multipart:Calling on_header_field with data[369:388]
+DEBUG:multipart.multipart:Calling on_header_value with data[390:471]
+DEBUG:multipart.multipart:Calling on_header_end with no data
+DEBUG:multipart.multipart:Calling on_header_field with data[473:485]
+DEBUG:multipart.multipart:Calling on_header_value with data[487:502]
+DEBUG:multipart.multipart:Calling on_header_end with no data
+DEBUG:multipart.multipart:Calling on_headers_finished with no data
+DEBUG:multipart.multipart:Calling on_part_data with data[506:27576]
+DEBUG:multipart.multipart:Calling on_part_data with data[0:1]
+DEBUG:multipart.multipart:Calling on_part_data with data[27577:48786]
+DEBUG:multipart.multipart:Calling on_part_data with data[0:1]
+DEBUG:multipart.multipart:Calling on_part_data with data[48787:65536]
+DEBUG:multipart.multipart:Calling on_part_data with data[0:1474]
+DEBUG:multipart.multipart:Calling on_part_end with no data
+DEBUG:multipart.multipart:Calling on_end with no data
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 246271f5-64d9-4ffb-99cf-9364d4597528
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 35992e61-f96d-49e6-a694-9a7904258ff9
+
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 77c13656-0e33-4e44-ad09-c941f943c927
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: c3e9da06-8a38-487d-952f-4b79ea13f8fe
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 5382e732-0682-47dc-bcaa-80f55b2a7ffa
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 8c8094f7-0473-4f50-a35d-d28ae08c0158
+
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 025412f0-a1cf-44de-af19-dc7d000472f3
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: c8cfb16b-8a58-4cf1-b7f4-a54f44b34b6d
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 175903fa-257c-450e-b8ca-3804bf3fcd85
+
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 403 None
+ERROR:root:Error occurred: 403 POST https://bigquery.googleapis.com/bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false: Access Denied: Project genai-usecases-uat: User does not have bigquery.jobs.create permission in project genai-usecases-uat.
+
+Location: None
+Job ID: 6d56d5da-ae3c-46d0-828b-e17e2b59b314
+
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/2fbe8107-6270-4a3d-b6cc-86a747e5898a?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/2fbe8107-6270-4a3d-b6cc-86a747e5898a?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+INFO:root:Starting to list files in folder
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9b1b01ed-5ddf-47a5-994c-5e0cd926d5b9?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9b1b01ed-5ddf-47a5-994c-5e0cd926d5b9?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Listed output extracted successfully
+INFO:root:Random prompts generated successfully
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9cc02b25-de51-4d12-997e-d4b8c5ceae55?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9cc02b25-de51-4d12-997e-d4b8c5ceae55?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+INFO:root:Starting to list files in folder
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/c83bf0cd-3c2c-4b1a-bb80-c11f36e9297d?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/c83bf0cd-3c2c-4b1a-bb80-c11f36e9297d?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Listed output extracted successfully
+INFO:root:Random prompts generated successfully
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:An error occurred in Main_questionEmbedding: 500: 404 Publisher Model `projects/genai-usecases-uat/locations/us-central1/publishers/google/models/textembedding-gecko@001` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9bb045fd-dea1-4cf2-946b-79c8d6b0fd12?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9bb045fd-dea1-4cf2-946b-79c8d6b0fd12?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/3a0a1b6e-b489-4bb4-ba72-8fda16c1e3bb?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/3a0a1b6e-b489-4bb4-ba72-8fda16c1e3bb?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/420a9279-c39b-4e51-86fb-b5b5cb502898?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/420a9279-c39b-4e51-86fb-b5b5cb502898?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/d9cc64db-2edf-481f-85df-721e4033a5e3?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/d9cc64db-2edf-481f-85df-721e4033a5e3?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+INFO:root:Starting to list files in folder
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/6bace7b2-651d-4dd7-a20e-aa218564e282?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/6bace7b2-651d-4dd7-a20e-aa218564e282?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Listed output extracted successfully
+INFO:root:Random prompts generated successfully
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:An error occurred in Main_questionEmbedding: 500: 404 Publisher Model `projects/genai-usecases-uat/locations/us-central1/publishers/google/models/textembedding-gecko@001` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+DEBUG:asyncio:Using proactor: IocpProactor
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/5916bf6d-24b4-44e3-b259-79d4375c63ff?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/5916bf6d-24b4-44e3-b259-79d4375c63ff?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+INFO:root:Starting to list folders
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/c4212d7b-c751-4a72-9588-fbc3b8981110?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/c4212d7b-c751-4a72-9588-fbc3b8981110?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:List of folders: ['filetype_test', 'ford_data', 'ford_details']
+INFO:root:Starting to list files in folder
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+DEBUG:urllib3.util.retry:Converted retries value: 3 -> Retry(total=3, connect=None, read=None, redirect=None, status=None)
+DEBUG:google.auth.transport.requests:Making request: POST https://oauth2.googleapis.com/token
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): oauth2.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://oauth2.googleapis.com:443 "POST /token HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): bigquery.googleapis.com:443
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "POST /bigquery/v2/projects/genai-usecases-uat/jobs?prettyPrint=false HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9dc3feb8-9ff5-4480-bb50-867843686289?maxResults=0&location=us-central1&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Query executed successfully
+DEBUG:urllib3.connectionpool:https://bigquery.googleapis.com:443 "GET /bigquery/v2/projects/genai-usecases-uat/queries/9dc3feb8-9ff5-4480-bb50-867843686289?fields=jobReference%2CtotalRows%2CpageToken%2Crows&location=us-central1&formatOptions.useInt64Timestamp=True&prettyPrint=false HTTP/1.1" 200 None
+INFO:root:Listed output extracted successfully
+INFO:root:Random prompts generated successfully
+DEBUG:google.auth._default:Checking serverKey.json for explicit credentials as part of auth process...
+ERROR:root:An error occurred in Main_questionEmbedding: 500: 404 Publisher Model `projects/genai-usecases-uat/locations/us-central1/publishers/google/models/textembedding-gecko@001` was not found or your project does not have access to it. Please ensure you are using a valid model version. For more information, see: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
