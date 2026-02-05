@@ -1,0 +1,214 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford_biz: <http://ford.com/biz/ontology/> .
+@prefix ford: <http://ford.com/tech/data/ontology/> . # Hypothetical technical ontology prefix based on example
+@prefix ford_glue: <http://ford.com/glue/ontology/> .
+
+ford_glue:FordGlueOntology rdf:type owl:Ontology ;
+    rdfs:label "Ford Glue Ontology" ;
+    rdfs:comment "Glue ontology connecting Ford's hypothetical technical data structures to its business semantic ontology. The technical ontology entities are hypothetical as no specific technical ontology file was provided." ;
+    owl:imports ford_biz:BusinessSemanticOntology ;
+    owl:imports <http://ford.com/tech/data/ontology/> . # Hypothetical import for technical ontology
+
+#
+# Class Mappings (Hypothetical technical classes to business concepts)
+#
+# Note: These mappings assume the existence of corresponding technical classes within the 'ford:' namespace.
+# These technical classes are illustrative, as no actual technical ontology was provided.
+
+# Customer mappings
+ford:CustomerDataEntity rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Customer ;
+    rdfs:comment "Maps a technical Customer data entity to the business concept of Customer." .
+
+# Account mappings
+ford:CustomerAccountRecord rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Account ;
+    rdfs:comment "Maps a technical Customer Account record to the business concept of Account." .
+
+# Vehicle mappings
+ford:VehicleInformationSystemEntry rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Vehicle ;
+    rdfs:comment "Maps a technical Vehicle information entry to the business concept of Vehicle." .
+
+# Order mappings
+ford:SalesOrderHeaderRecord rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Order ;
+    rdfs:comment "Maps a technical Sales Order header record to the business concept of Order." .
+
+# Product mappings
+ford:ProductMasterDataEntry rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Product ;
+    rdfs:comment "Maps a technical Product master data entry to the business concept of Product." .
+
+# Address mappings
+ford:PhysicalLocationAddressRecord rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Address ;
+    rdfs:comment "Maps a technical Physical Location Address record to the business concept of Address." .
+
+# Payment mappings
+ford:FinancialPaymentTransactionRecord rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Payment ;
+    rdfs:comment "Maps a technical Financial Payment Transaction record to the business concept of Payment." .
+
+# Dealership mappings
+ford:DealershipMasterRecord rdf:type owl:Class ;
+    owl:equivalentClass ford_biz:Dealership ;
+    rdfs:comment "Maps a technical Dealership master record to the business concept of Dealership." .
+
+#
+# Property Mappings (Hypothetical technical properties to business attributes)
+#
+# Note: These mappings assume the existence of corresponding technical properties within the 'ford:' namespace.
+# These technical properties are illustrative, as no actual technical ontology was provided.
+
+# Customer Datatype Properties
+ford:tech_customerID rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasCustomerId ;
+    rdfs:comment "Maps a technical customer identifier to the business attribute 'has Customer ID'." .
+
+ford:tech_customerName rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasCustomerName ;
+    rdfs:comment "Maps a technical customer name to the business attribute 'has Customer Name'." .
+
+ford:tech_customerEmail rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasEmail ;
+    rdfs:comment "Maps a technical customer email address to the business attribute 'has Email'." .
+
+ford:tech_customerPhoneNumber rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasPhoneNumber ;
+    rdfs:comment "Maps a technical customer phone number to the business attribute 'has Phone Number'." .
+
+# Account Datatype Properties
+ford:tech_accountNumber rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasAccountNumber ;
+    rdfs:comment "Maps a technical account number to the business attribute 'has Account Number'." .
+
+ford:tech_accountBalance rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasAccountBalance ;
+    rdfs:comment "Maps a technical account balance to the business attribute 'has Account Balance'." .
+
+# Vehicle Datatype Properties
+ford:tech_vehicleVIN rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasVIN ;
+    rdfs:comment "Maps a technical VIN to the business attribute 'has VIN'." .
+
+ford:tech_vehicleMake rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasMake ;
+    rdfs:comment "Maps a technical vehicle make to the business attribute 'has Make'." .
+
+ford:tech_vehicleModel rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasModel ;
+    rdfs:comment "Maps a technical vehicle model to the business attribute 'has Model'." .
+
+ford:tech_vehicleYear rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasYear ;
+    rdfs:comment "Maps a technical vehicle year to the business attribute 'has Year'." .
+
+# Order Datatype Properties
+ford:tech_orderID rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasOrderId ;
+    rdfs:comment "Maps a technical order identifier to the business attribute 'has Order ID'." .
+
+ford:tech_orderDate rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasOrderDate ;
+    rdfs:comment "Maps a technical order date to the business attribute 'has Order Date'." .
+
+ford:tech_orderStatus rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasOrderStatus ;
+    rdfs:comment "Maps a technical order status to the business attribute 'has Order Status'." .
+
+# Product Datatype Properties
+ford:tech_productID rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasProductId ;
+    rdfs:comment "Maps a technical product identifier to the business attribute 'has Product ID'." .
+
+ford:tech_productName rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasProductName ;
+    rdfs:comment "Maps a technical product name to the business attribute 'has Product Name'." .
+
+ford:tech_productPrice rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasProductPrice ;
+    rdfs:comment "Maps a technical product price to the business attribute 'has Product Price'." .
+
+# Address Datatype Properties
+ford:tech_addressStreet rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasStreet ;
+    rdfs:comment "Maps a technical street address to the business attribute 'has Street'." .
+
+ford:tech_addressCity rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasCity ;
+    rdfs:comment "Maps a technical city to the business attribute 'has City'." .
+
+ford:tech_addressState rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasState ;
+    rdfs:comment "Maps a technical state/province to the business attribute 'has State'." .
+
+ford:tech_addressPostalCode rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasPostalCode ;
+    rdfs:comment "Maps a technical postal/zip code to the business attribute 'has Postal Code'." .
+
+ford:tech_addressCountry rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasCountry ;
+    rdfs:comment "Maps a technical country to the business attribute 'has Country'." .
+
+# Payment Datatype Properties
+ford:tech_paymentID rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasPaymentId ;
+    rdfs:comment "Maps a technical payment identifier to the business attribute 'has Payment ID'." .
+
+ford:tech_paymentAmount rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasPaymentAmount ;
+    rdfs:comment "Maps a technical payment amount to the business attribute 'has Payment Amount'." .
+
+ford:tech_paymentDate rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasPaymentDate ;
+    rdfs:comment "Maps a technical payment date to the business attribute 'has Payment Date'." .
+
+# Dealership Datatype Properties
+ford:tech_dealershipID rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasDealershipId ;
+    rdfs:comment "Maps a technical dealership identifier to the business attribute 'has Dealership ID'." .
+
+ford:tech_dealershipName rdf:type owl:DatatypeProperty ;
+    rdfs:subPropertyOf ford_biz:hasDealershipName ;
+    rdfs:comment "Maps a technical dealership name to the business attribute 'has Dealership Name'." .
+
+# Object Property Mappings
+ford:tech_hasAccountLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:hasAccount ;
+    rdfs:comment "Maps a technical relationship for accounts to the business property 'has Account'." .
+
+ford:tech_ownsVehicleLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:ownsVehicle ;
+    rdfs:comment "Maps a technical relationship for vehicle ownership to the business property 'owns Vehicle'." .
+
+ford:tech_placedOrderLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:placedOrder ;
+    rdfs:comment "Maps a technical relationship for placed orders to the business property 'placed Order'." .
+
+ford:tech_containsProductLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:containsProduct ;
+    rdfs:comment "Maps a technical relationship for products within an order to the business property 'contains Product'." .
+
+ford:tech_hasAddressLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:hasAddress ;
+    rdfs:comment "Maps a technical relationship for an entity's address to the business property 'has Address'." .
+
+ford:tech_madePaymentLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:madePayment ;
+    rdfs:comment "Maps a technical relationship for customer payments to the business property 'made Payment'." .
+
+ford:tech_receivesPaymentLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:receivesPayment ;
+    rdfs:comment "Maps a technical relationship for order payments to the business property 'receives Payment'." .
+
+ford:tech_soldByLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:soldBy ;
+    rdfs:comment "Maps a technical relationship for a vehicle being sold by a dealership to the business property 'sold By'." .
+
+ford:tech_servicesVehicleLink rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf ford_biz:servicesVehicle ;
+    rdfs:comment "Maps a technical relationship for a dealership servicing a vehicle to the business property 'services Vehicle'." .

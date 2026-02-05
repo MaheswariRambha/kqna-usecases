@@ -1,0 +1,158 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford_biz: <http://ford.com/ontology/biz/ecommerce_vehicle_orders#> .
+
+ford_biz:EcommerceVehicleOrdersBusinessOntology a owl:Ontology ;
+    rdfs:label "E-commerce Vehicle Orders Business Ontology" ;
+    rdfs:comment "A business semantic ontology for E-commerce Vehicle Orders, focusing on key concepts, properties, and implicit business rules identified from the underlying data model." .
+
+#################################################################
+#    Classes
+#################################################################
+
+# Consumer/Customer Management Domain
+ford_biz:Consumer a owl:Class ;
+    rdfs:label "Consumer" ;
+    rdfs:comment "Represents a core consumer entity with personal details, often including status and birth date information." .
+
+ford_biz:ConsumerEmailAddress a owl:Class ;
+    rdfs:label "Consumer Email Address" ;
+    rdfs:comment "Represents a consumer's email contact information, including its status." .
+
+ford_biz:ConsumerPhoneNumber a owl:Class ;
+    rdfs:label "Consumer Phone Number" ;
+    rdfs:comment "Represents a consumer's phone contact information." .
+
+ford_biz:OnlineProfile a owl:Class ;
+    rdfs:label "Online Profile" ;
+    rdfs:comment "Represents an online guest or customer profile, typically containing login and contact details." .
+
+# Vehicle Orders & Transactions Domain
+ford_biz:VehicleOrder a owl:Class ;
+    rdfs:label "Vehicle Order" ;
+    rdfs:comment "Represents a specific order placed for a vehicle." .
+
+ford_biz:VehicleProtectionPlan a owl:Class ;
+    rdfs:label "Vehicle Protection Plan" ;
+    rdfs:comment "Details of a protection plan associated with a vehicle order." .
+
+ford_biz:VehicleTradeIn a owl:Class ;
+    rdfs:label "Vehicle Trade-In" ;
+    rdfs:comment "Historical record of a vehicle trade-in, including appraisal details." .
+
+ford_biz:VehicleTransaction a owl:Class ;
+    rdfs:label "Vehicle Transaction" ;
+    rdfs:comment "Details of a vehicle transaction, potentially containing Personally Identifiable Information (PII)." .
+
+ford_biz:VehicleTransactionHistory a owl:Class ;
+    rdfs:label "Vehicle Transaction History" ;
+    rdfs:comment "Historical record of a vehicle transaction, potentially containing Personally Identifiable Information (PII)." .
+
+# Vehicle Ownership Domain
+ford_biz:VehicleOwnership a owl:Class ;
+    rdfs:label "Vehicle Ownership" ;
+    rdfs:comment "Details related to the ownership of a vehicle, including acquisition, sale, and disposal dates." .
+
+# Sales Calendar/Time Management Domain
+ford_biz:SalesCalendarEntry a owl:Class ;
+    rdfs:label "Sales Calendar Entry" ;
+    rdfs:comment "An entry in the sales calendar, often used for temporal tracking, such as month-end flags." .
+
+#################################################################
+#    Properties
+#################################################################
+
+# Datatype Properties for Consumer/Customer Management
+ford_biz:hasAccountEmailAddress a owl:DatatypeProperty ;
+    rdfs:label "has Account Email Address" ;
+    rdfs:comment "The primary email address associated with an online profile." ;
+    rdfs:domain ford_biz:OnlineProfile ;
+    rdfs:range xsd:string .
+
+ford_biz:hasMaskedAccountEmailAddress a owl:DatatypeProperty ;
+    rdfs:label "has Masked Account Email Address" ;
+    rdfs:comment "The masked version of the email address associated with an online profile, typically for privacy." ;
+    rdfs:domain ford_biz:OnlineProfile ;
+    rdfs:range xsd:string .
+
+ford_biz:hasBirthDate a owl:DatatypeProperty ;
+    rdfs:label "has Birth Date" ;
+    rdfs:comment "The birth date of the consumer." ;
+    rdfs:domain ford_biz:Consumer ;
+    rdfs:range xsd:date .
+
+ford_biz:hasMaskedBirthDate a owl:DatatypeProperty ;
+    rdfs:label "has Masked Birth Date" ;
+    rdfs:comment "The masked version of the consumer's birth date." ;
+    rdfs:domain ford_biz:Consumer ;
+    rdfs:range xsd:date .
+
+ford_biz:hasConsumerStatus a owl:DatatypeProperty ;
+    rdfs:label "has Consumer Status" ;
+    rdfs:comment "Indicates the current status or condition of the consumer, influencing business logic or eligibility." ;
+    rdfs:domain ford_biz:Consumer ;
+    rdfs:range xsd:boolean .
+
+ford_biz:hasEmailStatusCode a owl:DatatypeProperty ;
+    rdfs:label "has Email Status Code" ;
+    rdfs:comment "A code indicating the status of a consumer's email address (e.g., active, bounced, unsubscribed)." ;
+    rdfs:domain ford_biz:ConsumerEmailAddress ;
+    rdfs:range xsd:string .
+
+# Datatype Properties for Vehicle Orders & Transactions
+ford_biz:hasAppraisalAmount a owl:DatatypeProperty ;
+    rdfs:label "has Appraisal Amount" ;
+    rdfs:comment "The monetary amount of the vehicle appraisal during a trade-in." ;
+    rdfs:domain ford_biz:VehicleTradeIn ;
+    rdfs:range xsd:decimal .
+
+ford_biz:hasAppraisalIdentifier a owl:DatatypeProperty ;
+    rdfs:label "has Appraisal Identifier" ;
+    rdfs:comment "A unique identifier for a vehicle appraisal." ;
+    rdfs:domain ford_biz:VehicleTradeIn ;
+    rdfs:range xsd:integer .
+
+# Datatype Properties for Vehicle Ownership
+ford_biz:hasAcquisitionDate a owl:DatatypeProperty ;
+    rdfs:label "has Acquisition Date" ;
+    rdfs:comment "The date when the vehicle was acquired." ;
+    rdfs:domain ford_biz:VehicleOwnership ;
+    rdfs:range xsd:date .
+
+ford_biz:hasCreationDate a owl:DatatypeProperty ;
+    rdfs:label "has Creation Date" ;
+    rdfs:comment "The date when the vehicle ownership record was created." ;
+    rdfs:domain ford_biz:VehicleOwnership ;
+    rdfs:range xsd:date .
+
+ford_biz:hasDealerReportedSaleDate a owl:DatatypeProperty ;
+    rdfs:label "has Dealer Reported Sale Date" ;
+    rdfs:comment "The date of sale as reported by the dealer for the vehicle." ;
+    rdfs:domain ford_biz:VehicleOwnership ;
+    rdfs:range xsd:date .
+
+ford_biz:hasDisposalDate a owl:DatatypeProperty ;
+    rdfs:label "has Disposal Date" ;
+    rdfs:comment "The date when the vehicle was disposed of." ;
+    rdfs:domain ford_biz:VehicleOwnership ;
+    rdfs:range xsd:date .
+
+ford_biz:hasDisposalFlag a owl:DatatypeProperty ;
+    rdfs:label "has Disposal Flag" ;
+    rdfs:comment "A flag indicating whether the vehicle has been disposed of, influencing related business logic." ;
+    rdfs:domain ford_biz:VehicleOwnership ;
+    rdfs:range xsd:boolean .
+
+# Datatype Properties for Sales Calendar/Time Management
+ford_biz:isMonthEnd a owl:DatatypeProperty ;
+    rdfs:label "is Month End" ;
+    rdfs:comment "A flag indicating if the calendar entry represents a month-end period, important for financial or reporting closures." ;
+    rdfs:domain ford_biz:SalesCalendarEntry ;
+    rdfs:range xsd:boolean .
+
+#################################################################
+#    Object Properties (none explicitly identified in analysis)
+#################################################################
+# As per analysis, no explicit object properties were identified by the `get_relationship_semantics` tool.
+# Relationships are inferred through shared identifiers in the data rather than explicit OWL object properties.

@@ -1,0 +1,155 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford_biz: <http://www.example.com/ford_biz#> .
+@prefix ford: <http://www.example.com/ford_tech#> . # Hypothetical Technical Ontology
+@prefix ford_glue: <http://www.example.com/ford_glue#> .
+
+ford_glue:FordGlueOntology rdf:type owl:Ontology ;
+    rdfs:label "Ford Technical to Business Glue Ontology" ;
+    rdfs:comment "This ontology provides the mapping layer between the Ford technical data model ontology and the Ford business semantics ontology." ;
+    owl:versionIRI <http://www.example.com/ford_glue/v1.0> ;
+    owl:versionInfo "v1.0" ;
+    owl:imports ford_biz:BusinessSemantics ;
+    owl:imports <http://www.example.com/ford_tech> . # Assuming this is the URI for the hypothetical technical ontology
+
+# --- Class Mappings ---
+
+# Map technical Customer classes to business Customer concept
+ford:CustomerRecord rdf:type owl:Class ;
+    rdfs:label "Customer Record" ;
+    rdfs:comment "Technical representation of a customer's data." ;
+    owl:equivalentClass ford_biz:Customer .
+
+# Map technical Vehicle classes to business Vehicle concept
+ford:VehicleInventoryItem rdf:type owl:Class ;
+    rdfs:label "Vehicle Inventory Item" ;
+    rdfs:comment "Technical representation of a vehicle in inventory." ;
+    owl:equivalentClass ford_biz:Vehicle .
+
+# Map technical Dealership classes to business Dealership concept
+ford:DealerLocation rdf:type owl:Class ;
+    rdfs:label "Dealer Location" ;
+    rdfs:comment "Technical representation of a dealership location." ;
+    owl:equivalentClass ford_biz:Dealership .
+
+# Map technical Order classes to business Order concept
+ford:SalesOrderTransaction rdf:type owl:Class ;
+    rdfs:label "Sales Order Transaction" ;
+    rdfs:comment "Technical representation of a sales order." ;
+    owl:equivalentClass ford_biz:Order .
+
+# Map technical Employee classes to business Employee concept
+ford:StaffMember rdf:type owl:Class ;
+    rdfs:label "Staff Member" ;
+    rdfs:comment "Technical representation of an employee." ;
+    owl:equivalentClass ford_biz:Employee .
+
+# --- Property Mappings (Datatype Properties) ---
+
+# Map technical customer ID to business hasCustomerID
+ford:customerID_technical rdf:type owl:DatatypeProperty ;
+    rdfs:label "customer ID (technical)" ;
+    rdfs:comment "Technical property for customer identifier." ;
+    rdfs:domain ford:CustomerRecord ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ford_biz:hasCustomerID .
+
+# Map technical VIN to business hasVIN
+ford:vin_technical rdf:type owl:DatatypeProperty ;
+    rdfs:label "VIN (technical)" ;
+    rdfs:comment "Technical property for Vehicle Identification Number." ;
+    rdfs:domain ford:VehicleInventoryItem ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ford_biz:hasVIN .
+
+# Map technical model name to business hasModel
+ford:modelName_technical rdf:type owl:DatatypeProperty ;
+    rdfs:label "model name (technical)" ;
+    rdfs:comment "Technical property for vehicle model name." ;
+    rdfs:domain ford:VehicleInventoryItem ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ford_biz:hasModel .
+
+# Map technical transaction amount to business hasPrice
+ford:transactionAmount_technical rdf:type owl:DatatypeProperty ;
+    rdfs:label "transaction amount (technical)" ;
+    rdfs:comment "Technical property for order or vehicle price." ;
+    rdfs:domain [ owl:unionOf ( ford:SalesOrderTransaction ford:VehicleInventoryItem ) ] ;
+    rdfs:range xsd:decimal ;
+    rdfs:subPropertyOf ford_biz:hasPrice .
+
+# Map technical order date to business hasOrderDate
+ford:orderDate_technical rdf:type owl:DatatypeProperty ;
+    rdfs:label "order date (technical)" ;
+    rdfs:comment "Technical property for the date an order was placed." ;
+    rdfs:domain ford:SalesOrderTransaction ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf ford_biz:hasOrderDate .
+
+# Map technical person/entity name to business hasName
+ford:personEntityName_technical rdf:type owl:DatatypeProperty ;
+    rdfs:label "person/entity name (technical)" ;
+    rdfs:comment "Technical property for the name of a person or entity." ;
+    rdfs:domain [ owl:unionOf ( ford:CustomerRecord ford:DealerLocation ford:StaffMember ) ] ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ford_biz:hasName .
+
+# Map technical employee ID to business hasEmployeeID
+ford:employeeIdentifier_technical rdf:type owl:DatatypeProperty ;
+    rdfs:label "employee identifier (technical)" ;
+    rdfs:comment "Technical property for employee ID." ;
+    rdfs:domain ford:StaffMember ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ford_biz:hasEmployeeID .
+
+# --- Property Mappings (Object Properties) ---
+
+# Map technical customer placing order to business placesOrder
+ford:customerPlacesTechnicalOrder rdf:type owl:ObjectProperty ;
+    rdfs:label "customer places technical order" ;
+    rdfs:comment "Technical property indicating a customer places an order." ;
+    rdfs:domain ford:CustomerRecord ;
+    rdfs:range ford:SalesOrderTransaction ;
+    rdfs:subPropertyOf ford_biz:placesOrder .
+
+# Map technical order including vehicle to business includesVehicle
+ford:orderIncludesTechnicalVehicle rdf:type owl:ObjectProperty ;
+    rdfs:label "order includes technical vehicle" ;
+    rdfs:comment "Technical property indicating an order includes a vehicle." ;
+    rdfs:domain ford:SalesOrderTransaction ;
+    rdfs:range ford:VehicleInventoryItem ;
+    rdfs:subPropertyOf ford_biz:includesVehicle .
+
+# Map technical vehicle sold by dealer to business soldBy
+ford:technicalVehicleSoldByDealer rdf:type owl:ObjectProperty ;
+    rdfs:label "technical vehicle sold by dealer" ;
+    rdfs:comment "Technical property indicating which dealer sold a vehicle." ;
+    rdfs:domain ford:VehicleInventoryItem ;
+    rdfs:range ford:DealerLocation ;
+    rdfs:subPropertyOf ford_biz:soldBy .
+
+# Map technical employee working at dealer to business worksAt
+ford:employeeWorksAtTechnicalDealer rdf:type owl:ObjectProperty ;
+    rdfs:label "employee works at technical dealer" ;
+    rdfs:comment "Technical property indicating an employee's dealership." ;
+    rdfs:domain ford:StaffMember ;
+    rdfs:range ford:DealerLocation ;
+    rdfs:subPropertyOf ford_biz:worksAt .
+
+# Map technical employee handles order to business handlesOrder
+ford:employeeHandlesTechnicalOrder rdf:type owl:ObjectProperty ;
+    rdfs:label "employee handles technical order" ;
+    rdfs:comment "Technical property indicating an employee processing an order." ;
+    rdfs:domain ford:StaffMember ;
+    rdfs:range ford:SalesOrderTransaction ;
+    rdfs:subPropertyOf ford_biz:handlesOrder .
+
+# Map technical customer associated with dealer to business associatedWith
+ford:customerTechnicalDealerAssociation rdf:type owl:ObjectProperty ;
+    rdfs:label "customer technical dealer association" ;
+    rdfs:comment "Technical property linking a customer to a dealership they interact with." ;
+    rdfs:domain ford:CustomerRecord ;
+    rdfs:range ford:DealerLocation ;
+    rdfs:subPropertyOf ford_biz:associatedWith .

@@ -1,0 +1,90 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford: <http://ford.com/ontology/platformecommerce_vehicle_orders#> .
+@prefix ford_biz: <http://ford.com/ontology/business_semantics/ecommerce_vehicle_orders#> .
+@prefix ford_glue: <http://ford.com/ontology/glue/ecommerce_vehicle_orders#> .
+
+ford_glue:EcommerceVehicleOrdersGlueOntology owl:Ontology ;
+    rdfs:label "Glue Ontology for E-commerce Vehicle Orders" ;
+    rdfs:comment "A glue ontology connecting the technical data model for e-commerce vehicle orders to the business semantic ontology." ;
+    owl:imports ford: ;
+    owl:imports ford_biz: .
+
+#################################################################
+#    Class Mappings (Technical to Business)
+#################################################################
+
+# Consumer/Customer Management Domain
+ford:ConConsumerV001Vw owl:equivalentClass ford_biz:Consumer .
+ford:AccOnlineProfileGuestVw owl:equivalentClass ford_biz:OnlineProfile .
+ford:CnsConsumerPhoneVw owl:equivalentClass ford_biz:ConsumerPhoneNumber .
+ford:CnsConsumerEmailVw owl:equivalentClass ford_biz:ConsumerEmailAddress .
+
+# Vehicle Orders & Transactions Domain
+# ford_biz:VehicleOrder is a consolidated view, no direct technical class mapping.
+ford:EcoVehOrdProtectionPlanConslVw owl:equivalentClass ford_biz:ProtectionPlan .
+ford:EcoVehOrdTradeinHistVw owl:equivalentClass ford_biz:TradeInRecord .
+ford:EcoVehOrdTransactionHistPiiVw owl:equivalentClass ford_biz:VehicleTransactionHistoryRecord .
+ford:EcoVehOrdTransactionConslPiiVw owl:equivalentClass ford_biz:VehicleTransaction .
+ford:EcoVehOrdWersConslVw owl:equivalentClass ford_biz:WersInformation .
+
+# Vehicle Ownership Domain
+ford:SlsVehicleOwnershipVw owl:equivalentClass ford_biz:VehicleOwnership .
+
+# Sales Calendar Domain
+ford:GtmSlsCalendarVw owl:equivalentClass ford_biz:SalesCalendarEntry .
+
+#################################################################
+#    Property Mappings (Technical to Business)
+#################################################################
+
+# General Identifiers
+ford:appraisalId owl:equivalentProperty ford_biz:hasId . # ID for TradeInRecord
+ford:transactionId owl:equivalentProperty ford_biz:hasId . # ID for VehicleTransaction & VehicleTransactionHistoryRecord
+
+# Consumer Properties
+ford:consumerStatus owl:equivalentProperty ford_biz:consumerStatus .
+ford:individualBirthDate owl:equivalentProperty ford_biz:individualBirthDate .
+ford:individualBirthDateMsk owl:equivalentProperty ford_biz:individualBirthDateMsk .
+
+# Online Profile Properties
+ford:accountEmailAddress owl:equivalentProperty ford_biz:accountEmailAddress .
+ford:accountEmailAddressMsk owl:equivalentProperty ford_biz:accountEmailAddressMsk .
+
+# Consumer Phone Number Properties
+ford:phoneNumber owl:equivalentProperty ford_biz:phoneNumber .
+ford:phoneType owl:equivalentProperty ford_biz:phoneType .
+
+# Consumer Email Address Properties
+ford:emailAddress owl:equivalentProperty ford_biz:emailAddress .
+ford:emailStatusCode owl:equivalentProperty ford_biz:emailStatusCode .
+
+# Protection Plan Properties
+ford:planType owl:equivalentProperty ford_biz:planType .
+ford:coverageAmount owl:equivalentProperty ford_biz:coverageAmount .
+
+# Trade-in Record Properties
+ford:appraisalAmt owl:equivalentProperty ford_biz:appraisalAmt .
+
+# Vehicle Ownership Properties
+ford:acquisitionDate owl:equivalentProperty ford_biz:acquisitionDate .
+ford:createDate owl:equivalentProperty ford_biz:createDate .
+ford:dealerReportedSaleDate owl:equivalentProperty ford_biz:dealerReportedSaleDate .
+ford:disposalDate owl:equivalentProperty ford_biz:disposalDate .
+ford:disposalFlag owl:equivalentProperty ford_biz:disposalFlag .
+ford:vehicleVin owl:equivalentProperty ford_biz:vehicleVIN .
+
+# Sales Calendar Entry Properties
+ford:calendarDate owl:equivalentProperty ford_biz:calendarDate .
+ford:monthEndFlag owl:equivalentProperty ford_biz:monthEndFlag .
+ford:fiscalYear owl:equivalentProperty ford_biz:fiscalYear .
+ford:fiscalQuarter owl:equivalentProperty ford_biz:fiscalQuarter .
+
+# Wers Information properties
+ford:wersType owl:equivalentProperty ford_biz:wersType .
+
+# Vehicle Transaction properties
+ford:transactionType owl:equivalentProperty ford_biz:transactionType .
+ford:transactionAmount owl:equivalentProperty ford_biz:transactionAmount .

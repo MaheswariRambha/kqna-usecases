@@ -1,0 +1,62 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford: <http://ford.com/ontology/platformecommerce_vehicle_orders#> .
+@prefix ford_biz: <http://ford.com/ontology/biz/ecommerce_vehicle_orders#> .
+@prefix ford_glue: <http://ford.com/ontology/glue/ecommerce_vehicle_orders#> .
+
+ford_glue:EcommerceVehicleOrdersGlueOntology a owl:Ontology ;
+    rdfs:label "E-commerce Vehicle Orders Glue Ontology" ;
+    rdfs:comment "A glue ontology connecting the technical data model for E-commerce Vehicle Orders to the business semantic ontology." ;
+    owl:imports
+        <http://ford.com/ontology/platformecommerce_vehicle_orders#> ,
+        <http://ford.com/ontology/biz/ecommerce_vehicle_orders#> .
+
+#################################################################
+#    Class Mappings
+#################################################################
+
+# Consumer/Customer Management Domain
+ford:ConConsumerV001Vw owl:equivalentClass ford_biz:Consumer .
+ford:CnsConsumerEmailVw owl:equivalentClass ford_biz:ConsumerEmailAddress .
+ford:CnsConsumerPhoneVw owl:equivalentClass ford_biz:ConsumerPhoneNumber .
+ford:AccOnlineProfileGuestVw owl:equivalentClass ford_biz:OnlineProfile .
+
+# Vehicle Orders & Transactions Domain
+ford:EcoVehOrdWersConslVw owl:equivalentClass ford_biz:VehicleOrder .
+ford:EcoVehOrdProtectionPlanConslVw owl:equivalentClass ford_biz:VehicleProtectionPlan .
+ford:EcoVehOrdTradeinHistVw owl:equivalentClass ford_biz:VehicleTradeIn .
+ford:EcoVehOrdTransactionConslPiiVw owl:equivalentClass ford_biz:VehicleTransaction .
+ford:EcoVehOrdTransactionHistPiiVw owl:equivalentClass ford_biz:VehicleTransactionHistory .
+
+# Vehicle Ownership Domain
+ford:SlsVehicleOwnershipVw owl:equivalentClass ford_biz:VehicleOwnership .
+
+# Sales Calendar/Time Management Domain
+ford:GtmSlsCalendarVw owl:equivalentClass ford_biz:SalesCalendarEntry .
+
+#################################################################
+#    Property Mappings
+#################################################################
+
+# Datatype Properties for Consumer/Customer Management
+ford:accountEmailAddress rdfs:subPropertyOf ford_biz:hasAccountEmailAddress .
+ford:accountEmailAddressMsk rdfs:subPropertyOf ford_biz:hasMaskedAccountEmailAddress .
+ford:individualBirthDate rdfs:subPropertyOf ford_biz:hasBirthDate .
+ford:individualBirthDateMsk rdfs:subPropertyOf ford_biz:hasMaskedBirthDate .
+ford:consumerStatus rdfs:subPropertyOf ford_biz:hasConsumerStatus .
+ford:emailStatusCode rdfs:subPropertyOf ford_biz:hasEmailStatusCode .
+
+# Datatype Properties for Vehicle Orders & Transactions
+ford:appraisalAmt rdfs:subPropertyOf ford_biz:hasAppraisalAmount .
+ford:appraisalId rdfs:subPropertyOf ford_biz:hasAppraisalIdentifier .
+
+# Datatype Properties for Vehicle Ownership
+ford:acquisitionDate rdfs:subPropertyOf ford_biz:hasAcquisitionDate .
+ford:createDate rdfs:subPropertyOf ford_biz:hasCreationDate .
+ford:dealerReportedSaleDate rdfs:subPropertyOf ford_biz:hasDealerReportedSaleDate .
+ford:disposalDate rdfs:subPropertyOf ford_biz:hasDisposalDate .
+ford:disposalFlag rdfs:subPropertyOf ford_biz:hasDisposalFlag .
+
+# Datatype Properties for Sales Calendar/Time Management
+ford:monthEndFlag rdfs:subPropertyOf ford_biz:isMonthEnd .

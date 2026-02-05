@@ -1,0 +1,6642 @@
+{
+  "domain": "ford_credit_financials",
+  "schemas": [
+    {
+      "dataset_id": "bq_246_amna_pstgress_lc_vw",
+      "name": "prj-dfdl-246-fcamna-p-246.bq_246_amna_pstgress_lc_vw.user_profile_hist_vw",
+      "project_id": "prj-dfdl-246-fcamna-p-246",
+      "table_id": "user_profile_hist_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accepted_terms_and_conditions_status"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "id"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "profile_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "registration_completion_status"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "source__operation"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "tnc_reference"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "created_datetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "source__from_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "source__to_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "updated_datetime"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_246_amna_pstgress_lc_vw",
+      "name": "prj-dfdl-246-fcamna-p-246.bq_246_amna_pstgress_lc_vw.retail_user_profile_attribute_hist_vw",
+      "project_id": "prj-dfdl-246-fcamna-p-246",
+      "table_id": "retail_user_profile_attribute_hist_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "master_customer_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "master_customer_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "id"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "source__operation"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "user_profile_id"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "created_datetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "source__from_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "source__to_date"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_account_fdp_dwc_vw",
+      "name": "prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.za001_retail_account_vw",
+      "project_id": "prj-dfdw-11-cstfn-p-11",
+      "table_id": "za001_retail_account_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_first_anniversary_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_next_accrual_group_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_non_accrual_status_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_accrual_day_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_accrual_due_unpaid_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_accrual_earned_mtd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_accrual_flat_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_accrued_earnings_start_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_charge_off_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_charge_off_mtd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_charge_off_ytd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_current_unearned_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_cycle_current_unearned_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_defer_earned_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_earn_rate_pc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_earned_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_original_accrual_term_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_original_unearned_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_paid_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_paid_mtd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_partial_payment_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_sequence_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_accrual_rebate_method_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "accrual_type.za004_accrual_type_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za001_fee_paid_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_due_unpaid_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_fee_assessed_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_fee_assessed_mtd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_fee_charge_off_mtd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_fee_charged_off_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_fee_paid_mtd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_fee_waived_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za005_fee_waived_mtd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fee_type.za001_fee_type_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "finance_plan_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "finance_plan_type.za001_financial_plan_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_first_payment_due_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_payment_schedule_effective_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_payment_sequence_start_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_payment_sequence_stop_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_fc_payment_schedule_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_flex_buy_second_payment_schedule_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_monthly_rental_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_monthly_rental_tax_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_payment_due_day_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_tax_collected_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_tax_earned_itd_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_tax_total_rt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_tax_type_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule.za008_vehicle_segment_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "insurance_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "insurance_type.za001_extended_service_plan_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "insurance_type.za001_insurance_premium_am"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "insurance_type.za001_insurance_type_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payment_performance"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payment_performance.za009_payment_performance_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payment_performance.za009_payment_performance_period_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cars_account_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_distributor_lessor_parent_account_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "employee_racf_identification_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_address_line1_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_address_line2_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_city_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_postal_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_state_abbreviation_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "owner_consumer_identifier__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "owner_country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_customer_nickname_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_status_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "actual_payoff_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bankruptcy_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "commercial_lease_commencement_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_close_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "extended_termination_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "final_payment_due_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_payment_received_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_transaction_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "max_delinquent_extension_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "max_due_date_extension_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "max_promotional_extension_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "max_termination_date_extension_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "new_next_payment_due_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "next_payment_due_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "next_scheduled_payment_due_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "original_final_payment_due_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "previous_next_payment_due_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "process_status_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "purchase_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "redemption_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "repossession_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "repossession_transaction_process_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "scheduled_termination_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "source_system_enter_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "statement_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "termination_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "unit_disposal_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "wearcare_cancel_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_archival_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eff_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exp_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "latest_greater_than_30_day_delinquency_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "returned_check_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "company_business_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_month_term_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "customer_electronic_funds_transfer_account_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_distributor_lessor_parent_account_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_distributor_lessor_parent_sequence_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_settlement_payment_method_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquent_extension_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "due_date_extension_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "finance_label_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_days_delinquent_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "latest_greater_than_30_day_delinquency_day_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "mileage_kilometer_allowed_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "original_contract_term_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "past_due_11_20_days_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "past_due_121_day_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "past_due_21_30_days_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "past_due_31_to_60_day_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "past_due_61_to_90_days_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "past_due_greater_than_90_days_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payment_schedule_category_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "preauthorized_payment_activity_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "primus_branch_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "product_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "promotional_extension_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "recover_by_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "recovery_method_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "repossession_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "returned_check_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "rewritten_lifetime_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "temination_date_extension_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "total_account_extension_month_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "total_payment_made_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "total_remaining_payment_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "advanced_percent"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "annual_percentage_rate_subvention_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "base_rent_payment_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "behavior_index_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "charge_off_balance_current_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "charge_off_paid_inception_to_date_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_annual_percentage_rate"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "credit_loss_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "credit_next_payment_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "current_lease_end_value_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_discount_rate_percent"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquent_interest_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquent_over_30_day_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquent_over_60_day_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquent_over_90_day_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquent_principal_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "disposal_fee_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "excess_mileage_kilometer_charge_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "excess_mileage_kilometer_received_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "excess_tax_assessed_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_last_payment_received_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_payment_schedule_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_total_account_extension_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "gross_lease_termination_sale_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "late_charge_delinquency_inception_to_date_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "late_charge_outstanding_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "manufacturer_suggested_retail_price_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "miscellaneous_charge_due_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "net_acquisition_cost_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "net_rate_score_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "net_receivable_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "net_trade_in_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "original_finance_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "original_loan_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "original_payment_schedule_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "outstanding_balance_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "owner_consumer_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "past_due_day_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payoff_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "rental_security_deposit_reconditioning_reserve_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "repossession_principal_balance_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "repossession_vehicle_sale_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "total_down_payment_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "total_promotional_extension_month_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_age_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "wear_and_tear_recondition_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "wholesale_new_business_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_rewrite_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_status_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_dealer_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_offer_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bankruptcy_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "billing_group_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "business_key_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "business_operations_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cars_account_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "charge_off_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "charge_off_status_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "comptroller_call_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "comptroller_call_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_renewal_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_chargeback_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_chargeback_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "deceased_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delete_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquency_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "discounting_original_branch_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ebill_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "employee_racf_identification_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "extension_reason_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "finance_label_abbreviated_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "finance_label_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_special_purchase_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ford_credit_special_purchase_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_address_line1_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_address_line2_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_city_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_postal_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "garage_state_abbreviation_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "hold_statement_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "interest_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "la_product_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "legal_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "legal_status_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lending_automotive_product_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "liability_plan_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "loan_source_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "loan_source_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "local_sale_type_key"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_user_id_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "manufacturer_repurchase_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "national_recovery_center_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "new_used_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "new_used_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "owner_country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payment_method_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payment_schedule_category_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "portfolio_purchase_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "portfolio_sale_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "product_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_status_reason_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "reference_extension_reason_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "repossession_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "repurchase_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "securitized_process_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "securitized_process_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "service_branch_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "special_payment_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "subvention_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_customer_nickname_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_identification_serial_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_identification_serial_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_power_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_usage_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_usage_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "wearcare_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "welcome_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "whole_loan_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_status_timestamp"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_created_date"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_account_fdp_dwc_vw",
+      "name": "prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.za010_retail_account_ext1_vw",
+      "project_id": "prj-dfdw-11-cstfn-p-11",
+      "table_id": "za010_retail_account_ext1_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "charge_off_itd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "charge_off_itd.za011_charge_off_itd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "charge_off_itd.za011_ff_charge_off_itd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "debt_manager_account_message"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "debt_manager_account_message.za012_dm_account_message_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cars_account_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eff_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exp_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delinquent_total_days_past_due_count"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "late_charge_total_assessed_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "principal_charge_off_itd_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "reposession_estimated_loss_amount"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "business_key_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cars_account_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "disposal_method_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_user_id_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payoff_current_month_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "process_post_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "process_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "process_status_reason_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "router_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "termination_current_month_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "termination_grounding_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "termination_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "termination_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_created_date"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_account_fdp_dwc_vw",
+      "name": "prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.zca001_customer_retail_account_vw",
+      "project_id": "prj-dfdw-11-cstfn-p-11",
+      "table_id": "zca001_customer_retail_account_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line1_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line2_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "birth_date__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "city_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "company_business_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_address_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_consumer_identifier__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "master_customer_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "middle_initial_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone_number_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "postal_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_customer_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "social_security_number_social_insurance_number_tax_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "state_abbreviation_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_manager_owner_enrollment_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "birth_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dmdc_active_match_process_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eff_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exp_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "safe_email_last_check_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_effective_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "company_business_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "customer_account_identification_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "discounting_customer_business_organization_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "latest_probability_of_payment_score_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "master_customer_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "servicing_customer_business_organization_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "social_security_number_social_insurance_number_tax_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "tier_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_consumer_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_customer_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_manager_owner_enrollment_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "active_duty_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line1_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line2_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "applicant_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "applicant_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "business_key_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "buyer_direct_market_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "buyer_do_not_call_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "buyer_email_solicitation_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "city_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "commercial_experience_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "commercial_experience_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "commercial_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "company_business_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "customer_liability_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "customer_relationship_type_n_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "do_not_call_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_address_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_hard_bounce_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_inbound_response_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_soft_bounce_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_time_account_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_time_lease_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_time_retail_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "generational_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_user_id_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "middle_initial_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "opt_out_direct_marketing_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "opt_out_email_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "person_commercial_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone_language_choice_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone_number_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "postal_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "report_to_credit_bureau_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "safe_email_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "servicing_customer_business_organization_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "share_data_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "social_security_number_social_insurance_number_tax_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "state_abbreviation_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "state_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "written_language_choice_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_manager_owner_last_login_timestamp"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_inbound_response_timestamp"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_created_date"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_account_fdp_dwc_vw",
+      "name": "prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.zca001_customer_retail_account_curr_vw",
+      "project_id": "prj-dfdw-11-cstfn-p-11",
+      "table_id": "zca001_customer_retail_account_curr_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line1_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line2_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "birth_date__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "city_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "company_business_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_address_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_consumer_identifier__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "master_customer_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "middle_initial_name__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone_number_text__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "postal_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_customer_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "social_security_number_social_insurance_number_tax_number__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "state_abbreviation_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_manager_owner_enrollment_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "birth_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dmdc_active_match_process_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eff_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exp_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "safe_email_last_check_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_effective_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "company_business_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "customer_account_identification_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "discounting_customer_business_organization_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "latest_probability_of_payment_score_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "master_customer_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "servicing_customer_business_organization_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "social_security_number_social_insurance_number_tax_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "tier_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_consumer_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_account_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "receivable_customer_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_manager_owner_enrollment_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "active_duty_status_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line1_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "address_line2_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_account_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "applicant_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "applicant_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "business_key_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "buyer_direct_market_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "buyer_do_not_call_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "buyer_email_solicitation_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "city_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "commercial_experience_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "commercial_experience_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "commercial_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "company_business_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "customer_liability_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "customer_relationship_type_n_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "do_not_call_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_address_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_hard_bounce_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_inbound_response_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_soft_bounce_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "financer_country_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_time_account_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_time_lease_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_time_retail_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "generational_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_user_id_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "middle_initial_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "opt_out_direct_marketing_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "opt_out_email_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "person_commercial_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone_language_choice_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone_number_text"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "postal_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "report_to_credit_bureau_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_hash"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "safe_email_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "servicing_customer_business_organization_code_description"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "share_data_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "social_security_number_social_insurance_number_tax_number"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "state_abbreviation_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "state_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "written_language_choice_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_manager_owner_last_login_timestamp"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_inbound_response_timestamp"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "row_created_date"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_fcna_survey_response_fdp_dmc_vw",
+      "name": "prj-dfdm-90-cx-p-90.bq_fcna_survey_response_fdp_dmc_vw.fcna_journey_consumer_nps_vw",
+      "project_id": "prj-dfdm-90-cx-p-90",
+      "table_id": "fcna_journey_consumer_nps_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "emailid__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "verbatim__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eventdate"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eventdatetimestart"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "npscalculate"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "npsresponse"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "emailid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eventid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "npscategory"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "npsverbatimtopics"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "objectivemet"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "primaryreason"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "surveytype"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "touchpointchannel"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "verbatim"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_fcna_survey_response_fdp_dmc_vw",
+      "name": "prj-dfdm-90-cx-p-90.bq_fcna_survey_response_fdp_dmc_vw.fcna_consumer_survey_response_vw",
+      "project_id": "prj-dfdm-90-cx-p-90",
+      "table_id": "fcna_consumer_survey_response_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "alert_closed_by__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_account_id_txt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_agent_txt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_agent_unit__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_action_plan_cmt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_great_story_cmt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_notes_cmt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_recommendations_cmt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_root_problems_other_txt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_customer_id_txt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cc_alert_close_cmt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "firstname__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_dealership_issues_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_info_not_received_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_info_not_received_fc_agreement_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_issues_making_first_payment_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_registration_issues_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_overallexperience_cmt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_primary_reason_other_txt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservicimprovement_suggestion_txt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservicsuggestion_to_improvalt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lastname__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_info_not_received_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_info_not_received_fc_agreement_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_issues_making_first_payment_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_registration_issues_comment__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_customerservicimprovement_suggestion_txt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_customerservicoverallexperienccmt__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "alert_closed_by"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "alert_status"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "alert_type"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_account_id_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_agent_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_agent_unit"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_application_status_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_apr_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_call_recording_url_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_action_plan_cmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_action_taken_new_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_great_story_cmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_great_story_share_teams_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_notes_cmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_problem_resolution_new_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_recommendations_cmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_root_problems_mvalt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_case_root_problems_other_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_contact_method_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_customerservicoverallexperienccmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_finance_source_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_interaction_id_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_interaction_reason_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_interaction_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_interaction_type_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_product_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_term_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_tier_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_vehicle_condition_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_vehicle_make_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_vehicle_model_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_cc_vehicle_year_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_customer_id_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_language_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "bp_uniquerecordid_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cc_alert_close_cmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "firstname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_accountmanager_reason_for_contact_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_any_issues_attempting_account_manager_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_any_issues_attempting_fin_account_manager_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_any_issues_making_first_payment_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_dealership_issues_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_info_not_received_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_info_not_received_fc_agreement_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_info_preferencauto_financing_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_issues_making_first_payment_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_issues_making_first_payment_financyn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_received_all_info_ford_credit_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_received_all_info_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cc_registration_issues_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_agreement_expectation_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_agreement_ratimg_scale"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_communication_end_financalt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_communication_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_contract_end_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_contract_end_expectationtxt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_leasbuyout_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_leasend_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_leasexpectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_new_vehiclexpectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_renewal_option_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_titlexpectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_tradein_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_turnin_process_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_usagreement_ratimg_scale"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_uscontract_end_expectationtxt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_vehiclinspection_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_cs_vehiclreturn_expectation_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerserviccommunity_panel_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_accomplish_objective_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_financesource_ltr_likelyscale11"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_financesource_trust_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_inbound_primary_reason_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_overallexperience_cmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_primary_reason_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservice_primary_reason_other_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservichappy_with_namyn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservicimprovement_suggestion_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservicprovidpi_yn"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservicreason_for_contact_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservicsuggestion_to_improvalt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fordcredit_customerservictreated_by_fc_alt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lastname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phone"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "responsedate"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "surveyid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_info_not_received_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_info_not_received_fc_agreement_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_issues_making_first_payment_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_cc_registration_issues_comment"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_customerservicimprovement_suggestion_txt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "translation_to_english_fordcredit_customerservicoverallexperienccmt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "load_timestamp"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_fcna_journey_fdp_dmc_vw",
+      "name": "prj-dfdm-90-cx-p-90.bq_fcna_journey_fdp_dmc_vw.fcna_consumer_csc_termination_call_detail_vw",
+      "project_id": "prj-dfdm-90-cx-p-90",
+      "table_id": "fcna_consumer_csc_termination_call_detail_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "digitsdialed__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dnis__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7_cust_acct_nb__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agentskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_answered_in"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delaytime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "hold_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "localqtime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "networktime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "precisionqueueid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ring_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routercallkey"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routercallkeyday"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "skillgroupskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "talk_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "tcd_calltypeid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "timetoaband"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "worktime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agent_enterprisename"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_center"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callguid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "calltype"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "digitsdialed"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dnis"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "precision_queue"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "skill_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "type_of_call"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7_cust_acct_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_end_date_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_queued"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_start_date_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "df_bq_update_ts"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_fcna_journey_fdp_dmc_vw",
+      "name": "prj-dfdm-90-cx-p-90.bq_fcna_journey_fdp_dmc_vw.fcna_consumer_master_customer_lookup_vw",
+      "project_id": "prj-dfdm-90-cx-p-90",
+      "table_id": "fcna_consumer_master_customer_lookup_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cntry_cd__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cust_acct_nb__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cust_nb__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_addr_tx__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_nm__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_nm__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "mddl_intl_nm__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "mstr_cust_nb__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_city_area_cd__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_nb__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cntrct_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "scheduled_cntrct_end_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "acct_stat_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "fin_label_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "mstr_cust_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "prod_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cust_acct_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "account_archival_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "acct_stat_cd_ds"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "acct_stat_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "actl_cntrct_end_dt"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "analytical_offer_identifier"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "applcnt_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cmmrcl_in"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cntry_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "contract_close_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cust_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "email_addr_tx"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "extended_termination_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "first_nm"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "firsttimecustomer_indicator"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "glba_shr_data_in"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "last_nm"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "mddl_intl_nm"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "opncls_in"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "payoff_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_city_area_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "scheduled_termination_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "spcl_mail_in"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "termination_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "veh_make_abbr_ds"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "veh_mdl_abbr_ds"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vin_serial_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vin_serial_nb__msk"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_14_pacsvb_lc_vw",
+      "name": "prj-dfdl-510-pacsvb-p-510.bq_14_pacsvb_lc_vw.yg2t015_phn_vw",
+      "project_id": "prj-dfdl-510-pacsvb-p-510",
+      "table_id": "yg2t015_phn_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cntry_cd__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_user_id_cd__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_extn_tx__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_nb_tx__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_id_nb"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "cntry_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ex_drctry_in"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_user_id_cd"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_extn_tx"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "phn_nb_tx"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "lstupdt_ts"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_248_cisco_fc_lnd_lc_vw",
+      "name": "prj-dfdl-248-cisco-p-248.bq_248_cisco_fc_lnd_lc_vw.fc_gcp_termination_call_detail_vw",
+      "project_id": "prj-dfdl-248-cisco-p-248",
+      "table_id": "fc_gcp_termination_call_detail_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ani__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "recoverykey"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agentskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agentteamid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "applicationtaskdisposition"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "billrate"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "calldisposition"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "calldispositionflag"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callsegmenttime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "calltypeid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "conferencetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delaytime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "duration"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eccpayloadid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "enterprisequeuetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "futureuseint1"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "futureuseint2"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "futureuseint3"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "futureuseint4"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "futureuseint5"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "holdtime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "icrcallkey"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "icrcallkeychild"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "icrcallkeyparent"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "instrumentportnumber"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "localqtime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "mrdomainid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "netqtime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "networkskillgroupqtime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "networktargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "networktime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "peripheralcallkey"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "peripheralcalltype"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "peripheralid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "precisionqueueid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "precisionqueuesteporder"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "priority"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "protocolid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "pstntrunkgroupchannelnumber"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "recoveryday"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ringtime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routedagentskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routedserviceskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routedskillgroupskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routeid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routercallkey"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routercallkeyday"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routercallkeysequencenumber"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "serviceskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "skillgroupskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "sourceagentskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "talktime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "timetoaband"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "timezone"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "trunk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "trunkgroupid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "worktime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agentanswersenabled"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agentperipheralnumber"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agentsessionid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ani"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "answeredwithinservicelevel"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "applicationdata"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "attributes"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "badcalltag"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callguid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callreferenceid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ced"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "digitsdialed"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dnis"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "futureusevarchar1"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "futureusevarchar2"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "locationparamname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "locationparampkid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "newtransaction"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "originated"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "pstntrunkgroupid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "sourceagentperipheralnumber"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "usertouser"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable1"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable10"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable2"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable3"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable4"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable5"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable6"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable8"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable9"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "wrapupdata"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "answereddatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callterminateddatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "calltypereportingdatetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "conferenceenddatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "conferencestartdatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "consultenddatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "consultstartdatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "datetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dbdatetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "df_bq_update_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "startdatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "transferreddatetimeutc"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "wrapupstartdatetimeutc"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_248_cisco_fc_lnd_lc_vw",
+      "name": "prj-dfdl-248-cisco-p-248.bq_248_cisco_fc_lnd_lc_vw.fc_gcp_click_fox_tcd_data_new_vw",
+      "project_id": "prj-dfdl-248-cisco-p-248",
+      "table_id": "fc_gcp_click_fox_tcd_data_new_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "digitsdialed__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dnis__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "recoverykey"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agentskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_answered_in"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "delaytime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "hold_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "localqtime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "networktime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "precisionqueueid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "ring_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routercallkey"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "routercallkeyday"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "skillgroupskilltargetid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "talk_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "tcd_calltypeid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "timetoaband"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "worktime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "agent_enterprisename"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_center"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callguid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "calltype"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "digitsdialed"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dnis"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "precision_queue"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "skill_name"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "type_of_call"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "variable7"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_end_date_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_queued"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "call_start_date_time"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "df_bq_update_ts"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_248_cisco_fc_lnd_lc_vw",
+      "name": "prj-dfdl-248-cisco-p-248.bq_248_cisco_fc_lnd_lc_vw.fc_gcp_click_fox_nuance_element_sidea_vw",
+      "project_id": "prj-dfdl-248-cisco-p-248",
+      "table_id": "fc_gcp_click_fox_nuance_element_sidea_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementtypeid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "appname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callguid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exitstate"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "sessionid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "df_bq_update_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "enterdatetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exitdatetime"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_248_cisco_fc_lnd_lc_vw",
+      "name": "prj-dfdl-248-cisco-p-248.bq_248_cisco_fc_lnd_lc_vw.fc_gcp_click_fox_nuance_utterance_sidea_vw",
+      "project_id": "prj-dfdl-248-cisco-p-248",
+      "table_id": "fc_gcp_click_fox_nuance_utterance_sidea_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "varvalue__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "sessionid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "varname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "varvalue"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "df_bq_update_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eventdatetime"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_248_cisco_fc_lnd_lc_vw",
+      "name": "prj-dfdl-248-cisco-p-248.bq_248_cisco_fc_lnd_lc_vw.fc_gcp_click_fox_nuance_element_sideb_vw",
+      "project_id": "prj-dfdl-248-cisco-p-248",
+      "table_id": "fc_gcp_click_fox_nuance_element_sideb_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementtypeid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "appname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "callguid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exitstate"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "sessionid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "df_bq_update_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "enterdatetime"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "exitdatetime"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_248_cisco_fc_lnd_lc_vw",
+      "name": "prj-dfdl-248-cisco-p-248.bq_248_cisco_fc_lnd_lc_vw.fc_gcp_click_fox_nuance_utterance_sideb_vw",
+      "project_id": "prj-dfdl-248-cisco-p-248",
+      "table_id": "fc_gcp_click_fox_nuance_utterance_sideb_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "varvalue__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "elementid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "sessionid"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "varname"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "varvalue"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "df_bq_update_ts"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "eventdatetime"
+        }
+      ]
+    }
+  ],
+  "user_email": "user@example.com",
+  "supplemental_data": "1. Outstanding Accounts - How many outstanding consumer accounts exist\n\nQuery 1:\nSELECT 'USA' as country,\nsum(case when process_status_code is null Then 1 Else 0 end) as acct_os_ct,\nsum(abs(payoff_amount)-late_charge_outstanding_amount) as outstanding_balance_amount\nFROM `prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.za001_retail_account_vw` A\nLEFT JOIN (\n  SELECT analytical_account_identifier, process_status_code, termination_status_code\n  FROM `prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.za010_retail_account_ext1_vw`\n  WHERE eff_dt <= '2025-07-31' AND (exp_dt >= '2025-07-31' OR exp_dt IS NULL)\n) B ON A.analytical_account_identifier = B.analytical_account_identifier\nWHERE A.contract_status_code IN('AC')\nAND account_archival_date IS NULL\nAND eff_dt <= '2025-07-31'\nAND (exp_dt >= '2025-07-31' OR exp_dt IS NULL)\nAND contract_country_code = 'USA'\n\nUNION ALL\n\nSELECT 'CAN' as country,\nsum(case when process_status_code is null Then 1 Else 0 end) as acct_os_ct,\nsum(abs(payoff_amount)-late_charge_outstanding_amount) as outstanding_balance_amount\nFROM `prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.za001_retail_account_vw` A\nLEFT JOIN (\n  SELECT analytical_account_identifier, process_status_code, termination_status_code\n  FROM `prj-dfdw-11-cstfn-p-11.bq_account_fdp_dwc_vw.za010_retail_account_ext1_vw`\n  WHERE eff_dt <= '2025-07-01' AND (exp_dt >= '2025-07-01' OR exp_dt IS NULL)\n) B ON A.analytical_account_identifier = B.analytical_account_identifier\nWHERE A.contract_status_code IN('AC')\nAND account_archival_date IS NULL\nAND eff_dt <= '2025-07-01'\nAND (exp_dt >= '2025-07-01' OR exp_dt IS NULL)\nAND contract_country_code = 'CAN'\n\n---\n\n2. How many total customers are registered for Account Manager?\n\nQuery 2 - Registered Customers:\nUses za001_retail_account_vw, za010_retail_account_ext1_vw, zca001_customer_retail_account_vw\nKey Logic:\n- account_manager_owner_enrollment_indicator = 'Y' for registered customers\n- commercial_experience_indicator = 'N' for non-commercial accounts\n- Joins on analytical_account_identifier\n\n---\n\n3. How many unique digital logins (MAU) occurred?\n\nQuery 3 - Monthly Active Users:\nSELECT COUNT(DISTINCT master_customer_number) AS mau_count\nFROM `prj-dfdl-246-fcamna-p-246.bq_246_amna_pstgress_lc_vw.user_profile_hist_vw` user_profile\nJOIN `prj-dfdl-246-fcamna-p-246.bq_246_amna_pstgress_lc_vw.retail_user_profile_attribute_hist_vw` amna_user\nON user_profile.id = amna_user.user_profile_id\nWHERE user_profile.updated_datetime >= '2024-11-01 00:00:00 UTC'\nAND user_profile.updated_datetime < '2024-12-01 00:00:00 UTC'\nAND amna_user.country_code = 'USA'\n\n---\n\n4. How many total calls? Breakdown by IVR/CSC(Agent)\n\nQuery 5 - Agent Calls USA:\nSELECT COUNT(DISTINCT callguid) AS usa_call_count\nFROM `prj-dfdm-90-cx-p-90.bq_fcna_journey_fdp_dmc_vw.fcna_consumer_csc_termination_call_detail_vw`\nWHERE CAST(call_start_date_time AS DATE) >= '2025-01-01'\nAND CAST(call_start_date_time AS DATE) <= '2025-01-31'\nAND type_of_call IN ('Inbound Call Handled', 'Announced Transfer', 'Conferenced')\nAND PrecisionQueueID IN (5000, 5001, 5002, 5004, 5007, 5008, 5010, 5011, 5012, 5014, 5015, 5017, 5019, 5021, 5027, 5029, 5030, 5031, 5033, 5034, 5036, 5037, 5038, 5040, 5042, 5043, 5045, 5046, 5047, 5083, 5085, 5087, 5174, 5175, 6590, 6591, 6623)\n\nQuery 5 - Agent Calls Canada:\nSELECT COUNT(DISTINCT callguid) AS canada_call_count\nFROM `prj-dfdm-90-cx-p-90.bq_fcna_journey_fdp_dmc_vw.fcna_consumer_csc_termination_call_detail_vw`\nWHERE CAST(call_start_date_time AS DATE) >= '2024-01-01'\nAND CAST(call_start_date_time AS DATE) <= '2024-12-31'\nAND type_of_call IN ('Inbound Call Handled', 'Announced Transfer', 'Conferenced')\nAND precision_queue IN ('FCNA_CAN_CSC_FR_LEASE_PQ', 'FCNA_CAN_CSC_FR_FORDPASS_PQ', 'FCNA_CAN_CSC_FR_LincolnWay_PQ', 'FCNA_CAN_CSC_FORDPASS_PQ', 'FCNA_CAN_CSC_FR_RETAIL_PQ', 'FCNA_CAN_CSC_RETAIL_PQ', 'FCNA_CAN_CSC_LEASE_PQ', 'FCNA_CAN_CSC_LincolnWay_PQ')\n\nQuery 5b - Phone Number Extraction (Caller ID):\nUses fc_gcp_click_fox_tcd_data_new_vw, fc_gcp_click_fox_nuance_element_sidea_vw, fc_gcp_click_fox_nuance_utterance_sidea_vw\nJoins on callguid and elementid\nFilter: varname LIKE '%_ani%'\n\n---\n\n5. What is NPS for Account Manager?\n\nQuery 7 - NPS Calculation:\nWITH ResponseCounts AS (\n  SELECT\n    EXTRACT(YEAR FROM eventdate) AS year,\n    EXTRACT(MONTH FROM eventdate) AS month,\n    COUNT(*) AS total_responses,\n    COUNT(CASE WHEN npscalculate = 1 THEN 1 END) AS num_Promoters,\n    COUNT(CASE WHEN npscalculate = -1 THEN 1 END) AS num_Detractors\n  FROM `prj-dfdm-90-cx-p-90.bq_fcna_survey_response_fdp_dmc_vw.fcna_journey_consumer_nps_vw`\n  WHERE surveytype = 'Account Manager'\n  GROUP BY year, month\n)\nSELECT year, month, total_responses,\n  SAFE_DIVIDE(num_Promoters, total_responses) * 100 AS Percent_Promoters,\n  SAFE_DIVIDE(num_Detractors, total_responses) * 100 AS Percent_Detractors,\n  SAFE_DIVIDE(num_Promoters, total_responses) * 100 - SAFE_DIVIDE(num_Detractors, total_responses) * 100 AS NPS\nFROM ResponseCounts ORDER BY year, month\n\nQuery 7b - Survey MCN Mapping:\nSELECT jrny.*, acct.bp_cc_account_id_txt AS master_customer_number\nFROM `prj-dfdm-90-cx-p-90.bq_fcna_survey_response_fdp_dmc_vw.fcna_journey_consumer_nps_vw` jrny\nLEFT OUTER JOIN `prj-dfdm-90-cx-p-90.bq_fcna_survey_response_fdp_dmc_vw.fcna_consumer_survey_response_vw` acct\nON jrny.eventid = acct.surveyid AND jrny.account = SAFE_CAST(acct.bp_customer_id_txt AS INT64)\nWHERE bp_cc_interaction_type_alt = 'Account Manager'\n\n---\n\n6. What is percent accomplished purpose for Account Manager?\n\nQuery 8 - Percent Accomplished Purpose:\nWITH ResponseCounts AS (\n  SELECT\n    EXTRACT(YEAR FROM eventdate) AS year,\n    EXTRACT(MONTH FROM eventdate) AS month,\n    COUNT(CASE WHEN objectivemet IN ('Yes','No') THEN 1 END) AS total_responses,\n    COUNT(CASE WHEN objectivemet = 'Yes' THEN 1 END) AS num_Accomplished,\n    COUNT(CASE WHEN objectivemet = 'No' THEN 1 END) AS num_Not_Accomplished\n  FROM `prj-dfdm-90-cx-p-90.bq_fcna_survey_response_fdp_dmc_vw.fcna_journey_consumer_nps_vw`\n  WHERE surveytype = 'Account Manager'\n  GROUP BY year, month\n)\nSELECT year, month, total_responses,\n  SAFE_DIVIDE(num_Accomplished, total_responses) * 100 AS Percent_Accomplished_Purpose\nFROM ResponseCounts ORDER BY year, month"
+}

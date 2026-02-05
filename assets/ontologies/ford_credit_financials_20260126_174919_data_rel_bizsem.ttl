@@ -1,0 +1,293 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford_biz: <http://ford.com/ontology/business-semantics#> .
+
+<http://ford.com/ontology/business-semantics#> rdf:type owl:Ontology ;
+    rdfs:label "Ford Credit Business Semantics Ontology" ;
+    rdfs:comment "An ontology defining core business concepts, properties, and relationships within Ford Credit's financial and customer interaction domains. This ontology is derived from an analysis of various Ford Credit data views." .
+
+### Business Concept Classes
+
+ford_biz:Customer rdf:type owl:Class ;
+    rdfs:label "Customer" ;
+    rdfs:comment "Represents an individual or entity that interacts with Ford Credit products and services. This consolidates data from User Profiles and Master Customer Lookups." .
+
+ford_biz:RetailAccount rdf:type owl:Class ;
+    rdfs:label "Retail Account" ;
+    rdfs:comment "Represents a financial account, such as a loan or lease, held by a customer with Ford Credit." ;
+    rdfs:subClassOf [
+        rdf:type owl:Restriction ;
+        owl:onProperty ford_biz:isAccountOfCustomer ;
+        owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+        rdfs:comment "Every Retail Account must be associated with at least one Customer."
+    ] .
+
+ford_biz:CustomerInteraction rdf:type owl:Class ;
+    rdfs:label "Customer Interaction" ;
+    rdfs:comment "Captures details of various interactions a customer has with Ford Credit, including calls, online activity, and other touchpoints." .
+
+ford_biz:SurveyResponse rdf:type owl:Class ;
+    rdfs:label "Survey Response" ;
+    rdfs:comment "Contains feedback provided by a customer through surveys, such as NPS (Net Promoter Score) responses." .
+
+ford_biz:SpeechUtterance rdf:type owl:Class ;
+    rdfs:label "Speech Utterance" ;
+    rdfs:comment "Represents a transcribed segment of customer speech from interactions, often processed for analytics." ;
+    rdfs:subClassOf [
+        rdf:type owl:Restriction ;
+        owl:onProperty ford_biz:consistsOfElement ;
+        owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+        rdfs:comment "A Speech Utterance must consist of at least one Speech Element for analytical purposes."
+    ] .
+
+ford_biz:SpeechElement rdf:type owl:Class ;
+    rdfs:label "Speech Element" ;
+    rdfs:comment "Represents granular analytical elements derived from customer speech utterances, such as keywords, sentiment indicators, or specific topics." .
+
+ford_biz:PhoneRecord rdf:type owl:Class ;
+    rdfs:label "Phone Record" ;
+    rdfs:comment "Details of a phone interaction or call associated with a customer or account, often part of broader customer interaction data." .
+
+### Business Properties (Datatype Properties)
+
+# Customer Properties
+ford_biz:hasAcceptedTermsAndConditionsStatus rdf:type owl:DatatypeProperty ;
+    rdfs:label "Accepted Terms And Conditions Status" ;
+    rdfs:comment "Indicates if the customer has accepted the terms and conditions. A business state flag." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isFirstTimeCustomer rdf:type owl:DatatypeProperty ;
+    rdfs:label "Is First Time Customer" ;
+    rdfs:comment "A boolean indicator specifying if the customer is a first-time customer. A business state flag." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:boolean .
+
+ford_biz:hasCustomerAccountArchivalDate rdf:type owl:DatatypeProperty ;
+    rdfs:label "Customer Account Archival Date" ;
+    rdfs:comment "The date when the customer's account data was archived." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:date .
+
+ford_biz:optOutsDirectMarketing rdf:type owl:DatatypeProperty ;
+    rdfs:label "Opt-Out Direct Marketing Indicator" ;
+    rdfs:comment "Indicates if the customer has opted out of direct marketing communications. A business state flag." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:boolean .
+
+ford_biz:optOutsEmail rdf:type owl:DatatypeProperty ;
+    rdfs:label "Opt-Out Email Indicator" ;
+    rdfs:comment "Indicates if the customer has opted out of email communications. A business state flag." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:boolean .
+
+# Retail Account Properties
+ford_biz:hasAccountStatusCode rdf:type owl:DatatypeProperty ;
+    rdfs:label "Account Status Code" ;
+    rdfs:comment "The code representing the current status of the retail account. A critical business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:hasAccountStatusCodeDescription rdf:type owl:DatatypeProperty ;
+    rdfs:label "Account Status Code Description" ;
+    rdfs:comment "A human-readable description of the account status code." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:isBankruptcyIndicator rdf:type owl:DatatypeProperty ;
+    rdfs:label "Bankruptcy Indicator" ;
+    rdfs:comment "A boolean indicator if the account is associated with a bankruptcy event. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isChargeOffStatusCode rdf:type owl:DatatypeProperty ;
+    rdfs:label "Charge Off Status Code" ;
+    rdfs:comment "The code indicating if the account has been charged off. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:isContractStatusCode rdf:type owl:DatatypeProperty ;
+    rdfs:label "Contract Status Code" ;
+    rdfs:comment "The code representing the status of the contract for the retail account. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:isDeceasedIndicator rdf:type owl:DatatypeProperty ;
+    rdfs:label "Deceased Indicator" ;
+    rdfs:comment "Indicates if the account holder is deceased. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isDelinquencyIndicator rdf:type owl:DatatypeProperty ;
+    rdfs:label "Delinquency Indicator" ;
+    rdfs:comment "A boolean indicator if the account is currently delinquent. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isFirstTimeAccount rdf:type owl:DatatypeProperty ;
+    rdfs:label "Is First Time Account" ;
+    rdfs:comment "Indicates if this is the customer's first account of any type with Ford Credit. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isFirstTimeLease rdf:type owl:DatatypeProperty ;
+    rdfs:label "Is First Time Lease" ;
+    rdfs:comment "Indicates if this is the customer's first lease account with Ford Credit. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isFirstTimeRetail rdf:type owl:DatatypeProperty ;
+    rdfs:label "Is First Time Retail" ;
+    rdfs:comment "Indicates if this is the customer's first retail (non-lease) account with Ford Credit. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isPayoffCurrentMonth rdf:type owl:DatatypeProperty ;
+    rdfs:label "Is Payoff Current Month" ;
+    rdfs:comment "Indicates if the account is scheduled for payoff in the current month. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:hasLegalStatusCode rdf:type owl:DatatypeProperty ;
+    rdfs:label "Legal Status Code" ;
+    rdfs:comment "The code representing the legal status of the account. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:hasLegalStatusCodeDescription rdf:type owl:DatatypeProperty ;
+    rdfs:label "Legal Status Code Description" ;
+    rdfs:comment "A human-readable description of the legal status code." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:isManufacturerRepurchase rdf:type owl:DatatypeProperty ;
+    rdfs:label "Manufacturer Repurchase Indicator" ;
+    rdfs:comment "Indicates if the financed vehicle was a manufacturer repurchase. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isNationalRecoveryCenter rdf:type owl:DatatypeProperty ;
+    rdfs:label "National Recovery Center Indicator" ;
+    rdfs:comment "Indicates if the account is handled by a National Recovery Center. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isAccountManagerOwnerEnrolled rdf:type owl:DatatypeProperty ;
+    rdfs:label "Account Manager Owner Enrollment Indicator" ;
+    rdfs:comment "Indicates if the account manager owner is enrolled in a specific program or service. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:emailHardBounceIndicator rdf:type owl:DatatypeProperty ;
+    rdfs:label "Email Hard Bounce Indicator" ;
+    rdfs:comment "Indicates if emails to the account's primary address resulted in a hard bounce. A business state flag for communication health." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:emailSoftBounceIndicator rdf:type owl:DatatypeProperty ;
+    rdfs:label "Email Soft Bounce Indicator" ;
+    rdfs:comment "Indicates if emails to the account's primary address resulted in a soft bounce. A business state flag for communication health." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:hasEbillStatusCode rdf:type owl:DatatypeProperty ;
+    rdfs:label "Ebill Status Code" ;
+    rdfs:comment "The status code related to electronic billing for the account. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:isActiveDutyStatusCode rdf:type owl:DatatypeProperty ;
+    rdfs:label "Active Duty Status Code" ;
+    rdfs:comment "The status code indicating if the account holder is on active military duty. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:string .
+
+ford_biz:isCommercialExperience rdf:type owl:DatatypeProperty ;
+    rdfs:label "Commercial Experience Indicator" ;
+    rdfs:comment "Indicates if the customer has commercial account experience. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+ford_biz:isCommercial rdf:type owl:DatatypeProperty ;
+    rdfs:label "Commercial Indicator" ;
+    rdfs:comment "Indicates if the account is classified as a commercial account. A business state flag." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range xsd:boolean .
+
+# Customer Interaction Properties
+ford_biz:hasAlertStatus rdf:type owl:DatatypeProperty ;
+    rdfs:label "Alert Status" ;
+    rdfs:comment "The status of an alert associated with the customer interaction. A business state flag." ;
+    rdfs:domain ford_biz:CustomerInteraction ;
+    rdfs:range xsd:string .
+
+ford_biz:hasCallDispositionFlag rdf:type owl:DatatypeProperty ;
+    rdfs:label "Call Disposition Flag" ;
+    rdfs:comment "A flag indicating the outcome or disposition of a customer service call. A business state flag." ;
+    rdfs:domain ford_biz:CustomerInteraction ;
+    rdfs:range xsd:boolean .
+
+# Survey Response Properties
+ford_biz:hasBpCcApplicationStatusAlt rdf:type owl:DatatypeProperty ;
+    rdfs:label "BP CC Application Status Alt" ;
+    rdfs:comment "An alternative status for a Business Partner Credit Card application, often found in survey contexts. A business state flag." ;
+    rdfs:domain ford_biz:SurveyResponse ;
+    rdfs:range xsd:string .
+
+### Business Properties (Object Properties)
+
+ford_biz:hasRetailAccount rdf:type owl:ObjectProperty ;
+    rdfs:label "has Retail Account" ;
+    rdfs:comment "Relates a Customer to one of their retail accounts." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:RetailAccount ;
+    owl:inverseOf ford_biz:isAccountOfCustomer .
+
+ford_biz:isAccountOfCustomer rdf:type owl:ObjectProperty ;
+    rdfs:label "is Account Of Customer" ;
+    rdfs:comment "The inverse property of 'has Retail Account', linking a Retail Account back to its Customer." ;
+    rdfs:domain ford_biz:RetailAccount ;
+    rdfs:range ford_biz:Customer .
+
+ford_biz:interactsWith rdf:type owl:ObjectProperty ;
+    rdfs:label "interacts With" ;
+    rdfs:comment "Links a Customer to a specific interaction event, such as a call or online session." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:CustomerInteraction .
+
+ford_biz:submitsSurveyResponse rdf:type owl:ObjectProperty ;
+    rdfs:label "submits Survey Response" ;
+    rdfs:comment "Connects a Customer to a survey response they provided." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:SurveyResponse .
+
+ford_biz:pertainsToAccount rdf:type owl:ObjectProperty ;
+    rdfs:label "pertains To Account" ;
+    rdfs:comment "Indicates which Retail Account a Customer Interaction is related to." ;
+    rdfs:domain ford_biz:CustomerInteraction ;
+    rdfs:range ford_biz:RetailAccount .
+
+ford_biz:hasSpeechUtterance rdf:type owl:ObjectProperty ;
+    rdfs:label "has Speech Utterance" ;
+    rdfs:comment "Links a Customer Interaction (e.g., a call) to a captured speech utterance segment." ;
+    rdfs:domain ford_biz:CustomerInteraction ;
+    rdfs:range ford_biz:SpeechUtterance ;
+    rdfs:subPropertyOf [
+        rdf:type owl:Restriction ;
+        owl:maxCardinality "1"^^xsd:nonNegativeInteger ;
+        rdfs:comment "A Customer Interaction can have at most one primary speech utterance."
+    ] .
+
+ford_biz:consistsOfElement rdf:type owl:ObjectProperty ;
+    rdfs:label "consists Of Element" ;
+    rdfs:comment "Indicates that a Speech Utterance is composed of various analytical speech elements." ;
+    rdfs:domain ford_biz:SpeechUtterance ;
+    rdfs:range ford_biz:SpeechElement .
+
+ford_biz:hasPhoneRecord rdf:type owl:ObjectProperty ;
+    rdfs:label "has Phone Record" ;
+    rdfs:comment "Associates a Customer with a specific phone interaction record." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:PhoneRecord .

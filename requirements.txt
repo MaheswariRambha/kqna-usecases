@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+rdflib
+neo4j
+google-cloud-aiplatform
+google-cloud-bigquery
+google-cloud-storage
+pydantic
+greenlet

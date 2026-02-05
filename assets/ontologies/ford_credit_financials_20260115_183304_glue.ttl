@@ -1,0 +1,154 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford_biz: <http://www.ford.com/ontologies/business-semantics#> .
+@prefix ford: <http://www.ford.com/ontologies/technical-data#> .
+@prefix ford_glue: <http://www.ford.com/ontologies/glue#> .
+
+ford_glue:
+    a owl:Ontology ;
+    rdfs:label "Ford Technical-to-Business Glue Ontology" ;
+    rdfs:comment "A glue ontology connecting technical data model concepts to Ford's business semantics." ;
+    owl:imports ford_biz: ;
+    owl:imports ford: . # Assuming a technical ontology exists at this URI
+
+### Class Mappings ###
+
+# Customer Mappings
+ford:CustomerRecord
+    rdfs:subClassOf ford_biz:Customer ;
+    owl:equivalentClass ford_biz:Customer .
+
+# Account Mappings
+ford:FinancialAccount
+    rdfs:subClassOf ford_biz:Account ;
+    owl:equivalentClass ford_biz:Account .
+
+# Vehicle Mappings
+ford:VehicleInventoryItem
+    rdfs:subClassOf ford_biz:Vehicle ;
+    owl:equivalentClass ford_biz:Vehicle .
+
+# Dealership Mappings
+ford:DealerLocation
+    rdfs:subClassOf ford_biz:Dealership ;
+    owl:equivalentClass ford_biz:Dealership .
+
+# Order Mappings
+ford:SalesOrder
+    rdfs:subClassOf ford_biz:Order ;
+    owl:equivalentClass ford_biz:Order .
+
+# Product Mappings
+ford:VehicleProductModel
+    rdfs:subClassOf ford_biz:Product ;
+    owl:equivalentClass ford_biz:Product .
+
+# Service Mappings
+ford:ServiceEvent
+    rdfs:subClassOf ford_biz:Service ;
+    owl:equivalentClass ford_biz:Service .
+
+### Property Mappings ###
+
+# Datatype Property Mappings
+ford:customer_id
+    rdfs:subPropertyOf ford_biz:hasId .
+
+ford:account_id
+    rdfs:subPropertyOf ford_biz:hasId .
+
+ford:order_id
+    rdfs:subPropertyOf ford_biz:hasId .
+
+ford:vin_number
+    rdfs:subPropertyOf ford_biz:hasVIN .
+
+ford:customer_full_name
+    rdfs:subPropertyOf ford_biz:hasName .
+
+ford:dealer_name
+    rdfs:subPropertyOf ford_biz:hasName .
+
+ford:product_title
+    rdfs:subPropertyOf ford_biz:hasName .
+
+ford:service_description
+    rdfs:subPropertyOf ford_biz:hasName .
+
+ford:customer_address_line
+    rdfs:subPropertyOf ford_biz:hasAddress .
+
+ford:dealer_physical_address
+    rdfs:subPropertyOf ford_biz:hasAddress .
+
+ford:customer_email_address
+    rdfs:subPropertyOf ford_biz:hasEmail .
+
+ford:customer_phone_number
+    rdfs:subPropertyOf ford_biz:hasPhoneNumber .
+
+ford:dealer_phone_contact
+    rdfs:subPropertyOf ford_biz:hasPhoneNumber .
+
+ford:vehicle_model_name
+    rdfs:subPropertyOf ford_biz:hasModel .
+
+ford:product_model_code
+    rdfs:subPropertyOf ford_biz:hasModel .
+
+ford:manufacture_year
+    rdfs:subPropertyOf ford_biz:hasYear .
+
+ford:listed_price_usd
+    rdfs:subPropertyOf ford_biz:hasPrice .
+
+ford:service_cost_amount
+    rdfs:subPropertyOf ford_biz:hasPrice .
+
+ford:order_placement_date
+    rdfs:subPropertyOf ford_biz:hasDate .
+
+ford:service_completion_date
+    rdfs:subPropertyOf ford_biz:hasDate .
+
+ford:order_status_code
+    rdfs:subPropertyOf ford_biz:hasStatus .
+
+ford:service_status_text
+    rdfs:subPropertyOf ford_biz:hasStatus .
+
+ford:current_account_balance
+    rdfs:subPropertyOf ford_biz:hasBalance .
+
+ford:account_type_code
+    rdfs:subPropertyOf ford_biz:hasType .
+
+ford:product_category
+    rdfs:subPropertyOf ford_biz:hasType .
+
+ford:service_category
+    rdfs:subPropertyOf ford_biz:hasType .
+
+# Object Property Mappings
+ford:customer_owns_vehicle_relation
+    rdfs:subPropertyOf ford_biz:owns .
+
+ford:customer_has_account_relation
+    rdfs:subPropertyOf ford_biz:hasAccount .
+
+ford:order_placed_by_customer
+    rdfs:subPropertyOf ford_biz:placedBy .
+
+ford:order_contains_product_item
+    rdfs:subPropertyOf ford_biz:containsProduct .
+
+ford:product_sold_by_dealership
+    rdfs:subPropertyOf ford_biz:soldBy .
+
+ford:vehicle_serviced_at_dealership
+    rdfs:subPropertyOf ford_biz:servicedAt .
+
+ford:service_associated_with_vehicle
+    rdfs:subPropertyOf ford_biz:associatedWithVehicle .

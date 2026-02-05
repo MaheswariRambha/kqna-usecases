@@ -1,0 +1,89 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford: <http://ford.com/ontology/platformford_credit_financials#> .
+@prefix ford_biz: <http://ford.com/ontology/ford_credit_financials/business/> .
+@prefix ford_glue: <http://ford.com/ontology/ford_credit_financials/glue/> .
+
+ford_glue:fordCreditFinancialsGlueOntology rdf:type owl:Ontology ;
+    rdfs:label "Ford Credit Financials Glue Ontology" ;
+    rdfs:comment "A glue ontology connecting the technical data ontology for Ford Credit Financials to its business semantic ontology." ;
+    owl:imports ford: ;
+    owl:imports ford_biz: .
+
+### Class Mappings ###
+
+# Customer/User Management Domain
+ford:UserProfileHistVw owl:equivalentClass ford_biz:CustomerProfile .
+ford:RetailUserProfileAttributeHistVw owl:equivalentClass ford_biz:RetailCustomerProfileAttribute .
+ford:FcnaJourneyConsumerNpsVw owl:equivalentClass ford_biz:CustomerJourneyNPS .
+ford:FcnaConsumerSurveyResponseVw owl:equivalentClass ford_biz:CustomerSurveyResponse .
+ford:FcnaConsumerCscTerminationCallDetailVw owl:equivalentClass ford_biz:CustomerServiceCallDetail .
+ford:FcnaConsumerMasterCustomerLookupVw owl:equivalentClass ford_biz:MasterCustomerLookup .
+
+# Financial Account Management Domain
+ford:Za001RetailAccountVw owl:equivalentClass ford_biz:RetailAccount .
+ford:Za010RetailAccountExt1Vw owl:equivalentClass ford_biz:RetailAccountExtension .
+ford:Zca001CustomerRetailAccountVw owl:equivalentClass ford_biz:CustomerRetailAccountHistory .
+ford:Zca001CustomerRetailAccountCurrVw owl:equivalentClass ford_biz:CurrentCustomerRetailAccount .
+
+# Interaction/Call Analytics Domain
+ford:Yg2T015PhnVw owl:equivalentClass ford_biz:PhoneInteractionRecord .
+ford:FcGcpTerminationCallDetailVw owl:equivalentClass ford_biz:PlatformCallTerminationDetail .
+ford:FcGcpClickFoxTcdDataNewVw owl:equivalentClass ford_biz:ClickFoxCallData .
+ford:FcGcpClickFoxNuanceElementSideaVw owl:equivalentClass ford_biz:NuanceInteractionElementA .
+ford:FcGcpClickFoxNuanceUtteranceSideaVw owl:equivalentClass ford_biz:NuanceUtteranceRecordA .
+ford:FcGcpClickFoxNuanceElementSidebVw owl:equivalentClass ford_biz:NuanceInteractionElementB .
+ford:FcGcpClickFoxNuanceUtteranceSidebVw owl:equivalentClass ford_biz:NuanceUtteranceRecordB .
+
+### Property Mappings ###
+
+# Customer Profile Properties
+ford:acceptedTermsAndConditionsStatus rdfs:subPropertyOf ford_biz:hasAcceptedTermsAndConditionsStatus .
+
+# Customer Retail Account Properties
+ford:accountManagerOwnerEnrollmentIndicator rdfs:subPropertyOf ford_biz:hasAccountManagerOwnerEnrollmentIndicator .
+ford:optOutDirectMarketingIndicator rdfs:subPropertyOf ford_biz:hasOptOutDirectMarketingIndicator .
+ford:emailHardBounceIndicator rdfs:subPropertyOf ford_biz:hasEmailHardBounceIndicator .
+ford:emailSoftBounceIndicator rdfs:subPropertyOf ford_biz:hasEmailSoftBounceIndicator .
+ford:firstTimeAccountIndicator rdfs:subPropertyOf ford_biz:isFirstTimeAccountIndicator .
+ford:firstTimeLeaseIndicator rdfs:subPropertyOf ford_biz:isFirstTimeLeaseIndicator .
+ford:firstTimeRetailIndicator rdfs:subPropertyOf ford_biz:isFirstTimeRetailIndicator .
+ford:optOutEmailIndicator rdfs:subPropertyOf ford_biz:hasOptOutEmailIndicator .
+ford:commercialExperienceIndicator rdfs:subPropertyOf ford_biz:hasCommercialExperienceIndicator .
+ford:commercialIndicator rdfs:subPropertyOf ford_biz:hasCommercialIndicator .
+ford:activeDutyStatusCode rdfs:subPropertyOf ford_biz:hasActiveDutyStatusCode .
+
+# Retail Account Properties
+ford:accountStatusCode rdfs:subPropertyOf ford_biz:hasAccountStatusCode .
+ford:accountStatusCodeDescription rdfs:subPropertyOf ford_biz:hasAccountStatusCodeDescription .
+ford:bankruptcyIndicator rdfs:subPropertyOf ford_biz:hasBankruptcyIndicator .
+ford:deceasedIndicator rdfs:subPropertyOf ford_biz:hasDeceasedIndicator .
+ford:delinquencyIndicator rdfs:subPropertyOf ford_biz:hasDelinquencyIndicator .
+ford:chargeOffStatusCode rdfs:subPropertyOf ford_biz:hasChargeOffStatusCode .
+ford:chargeOffStatusCodeDescription rdfs:subPropertyOf ford_biz:hasChargeOffStatusCodeDescription .
+ford:contractStatusCode rdfs:subPropertyOf ford_biz:hasContractStatusCode .
+ford:ebillStatusCode rdfs:subPropertyOf ford_biz:hasEbillStatusCode .
+ford:legalStatusCode rdfs:subPropertyOf ford_biz:hasLegalStatusCode .
+ford:legalStatusCodeDescription rdfs:subPropertyOf ford_biz:hasLegalStatusCodeDescription .
+ford:manufacturerRepurchaseIndicator rdfs:subPropertyOf ford_biz:hasManufacturerRepurchaseIndicator .
+ford:nationalRecoveryCenterIndicator rdfs:subPropertyOf ford_biz:hasNationalRecoveryCenterIndicator .
+ford:accountArchivalDate rdfs:subPropertyOf ford_biz:hasAccountArchivalDate .
+
+# Retail Account Extension Properties
+ford:payoffCurrentMonthIndicator rdfs:subPropertyOf ford_biz:hasPayoffCurrentMonthIndicator .
+
+# Master Customer Lookup Properties
+ford:firsttimecustomerIndicator rdfs:subPropertyOf ford_biz:isFirstTimeCustomerIndicator .
+ford:accountArchivalDate rdfs:subPropertyOf ford_biz:hasAccountArchivalDateMasterLookup . # Note: Reuses technical property 'accountArchivalDate' as it appears in FcnaConsumerMasterCustomerLookupVw
+
+# Customer Journey NPS Properties
+ford:account rdfs:subPropertyOf ford_biz:hasAccountIdentifier .
+
+# Customer Survey Response Properties
+ford:alertStatus rdfs:subPropertyOf ford_biz:hasAlertStatus .
+ford:bpCcApplicationStatusAlt rdfs:subPropertyOf ford_biz:hasBpCcApplicationStatusAlt .
+
+# Platform Call Termination Detail Properties
+ford:calldispositionflag rdfs:subPropertyOf ford_biz:hasCallDispositionFlag .

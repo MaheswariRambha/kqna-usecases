@@ -1,0 +1,701 @@
+{
+  "domain": "ecommerce_vehicle_orders",
+  "schemas": [
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "sls_vehicle_ownership_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Unique system generated number for a Consumer",
+            "generated": null
+          },
+          "name": "consumer_id"
+        },
+        {
+          "description": {
+            "current": "Masked: Unique system generated number for a Consumer",
+            "generated": null
+          },
+          "name": "consumer_id__msk"
+        },
+        {
+          "description": {
+            "current": "17 digit Vehicle Identification Number",
+            "generated": null
+          },
+          "name": "vin"
+        },
+        {
+          "description": {
+            "current": "Masked: 17 digit Vehicle Identification Number",
+            "generated": null
+          },
+          "name": "vin__msk"
+        },
+        {
+          "description": {
+            "current": "The ownership cycle number for the owner",
+            "generated": null
+          },
+          "name": "vehicle_ownership_cycle_number"
+        },
+        {
+          "description": {
+            "current": "date of vehicle acquisition",
+            "generated": null
+          },
+          "name": "acquisition_date"
+        },
+        {
+          "description": {
+            "current": "date of vehicle disposal",
+            "generated": null
+          },
+          "name": "disposal_date"
+        },
+        {
+          "description": {
+            "current": "Indicates if a vehicle has been disposed (Y/N)",
+            "generated": null
+          },
+          "name": "disposal_flag"
+        },
+        {
+          "description": {
+            "current": "Net revenue less costs",
+            "generated": null
+          },
+          "name": "contribution_margin"
+        },
+        {
+          "description": {
+            "current": "Gross revenue from vehicle sale",
+            "generated": null
+          },
+          "name": "gross_revenue"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "selling_dealer_key__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "vehicle_assigned_dealer_key__msk"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "create_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "dealer_reported_sale_date"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "disposal_type_code"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "net_revenue"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "_dfgdia_iso3_country_std_cnty"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "con_consumer_v001_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Unique system generated number for a Consumer",
+            "generated": null
+          },
+          "name": "consumer_id"
+        },
+        {
+          "description": {
+            "current": "Masked: Unique system generated number for a Consumer",
+            "generated": null
+          },
+          "name": "consumer_id__msk"
+        },
+        {
+          "description": {
+            "current": "First Name of the INDIVIDUAL-type consumer",
+            "generated": null
+          },
+          "name": "individual_first_name"
+        },
+        {
+          "description": {
+            "current": "Masked: First Name of the INDIVIDUAL-type consumer",
+            "generated": null
+          },
+          "name": "individual_first_name__msk"
+        },
+        {
+          "description": {
+            "current": "Surname of INDIVIDUAL-type consumer",
+            "generated": null
+          },
+          "name": "individual_last_name"
+        },
+        {
+          "description": {
+            "current": "Masked: Surname of INDIVIDUAL-type consumer",
+            "generated": null
+          },
+          "name": "individual_last_name__msk"
+        },
+        {
+          "description": {
+            "current": "date consumer was born",
+            "generated": null
+          },
+          "name": "individual_birth_date"
+        },
+        {
+          "description": {
+            "current": "Masked: date consumer was born",
+            "generated": null
+          },
+          "name": "individual_birth_date__msk"
+        },
+        {
+          "description": {
+            "current": "Masked: Consumer 1st Line Address",
+            "generated": null
+          },
+          "name": "consumer_address_line_1__msk"
+        },
+        {
+          "description": {
+            "current": "Description of the consumer type code (Individual/Business)",
+            "generated": null
+          },
+          "name": "consumer_type"
+        },
+        {
+          "description": {
+            "current": "Description of the consumer status code (Customer, Prospect)",
+            "generated": null
+          },
+          "name": "consumer_status"
+        },
+        {
+          "description": {
+            "current": "",
+            "generated": null
+          },
+          "name": "country_code__msk"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "cns_consumer_email_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id"
+        },
+        {
+          "description": {
+            "current": "Masked: Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id__msk"
+        },
+        {
+          "description": {
+            "current": "Sequential number for multiple emails",
+            "generated": null
+          },
+          "name": "email_seq_number"
+        },
+        {
+          "description": {
+            "current": "Consumer's email address",
+            "generated": null
+          },
+          "name": "email_address"
+        },
+        {
+          "description": {
+            "current": "Masked: Consumer's email address",
+            "generated": null
+          },
+          "name": "email_address__msk"
+        },
+        {
+          "description": {
+            "current": "Status of the email address (valid/invalid)",
+            "generated": null
+          },
+          "name": "email_status_code"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "acc_online_profile_guest_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Globally Unique Identifier (GUID) for the profile",
+            "generated": null
+          },
+          "name": "online_profile_id"
+        },
+        {
+          "description": {
+            "current": "Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id"
+        },
+        {
+          "description": {
+            "current": "Masked: Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id__msk"
+        },
+        {
+          "description": {
+            "current": "Email address of the user",
+            "generated": null
+          },
+          "name": "account_email_address"
+        },
+        {
+          "description": {
+            "current": "Masked: Email address of the user",
+            "generated": null
+          },
+          "name": "account_email_address__msk"
+        },
+        {
+          "description": {
+            "current": "First Name of User",
+            "generated": null
+          },
+          "name": "first_name"
+        },
+        {
+          "description": {
+            "current": "Masked: First Name of User",
+            "generated": null
+          },
+          "name": "first_name__msk"
+        },
+        {
+          "description": {
+            "current": "Last name of User",
+            "generated": null
+          },
+          "name": "last_name"
+        },
+        {
+          "description": {
+            "current": "Masked: Last name of User",
+            "generated": null
+          },
+          "name": "last_name__msk"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_phone_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "cns_consumer_phone_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id"
+        },
+        {
+          "description": {
+            "current": "Masked: Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id__msk"
+        },
+        {
+          "description": {
+            "current": "The 10 digit phone number",
+            "generated": null
+          },
+          "name": "phone_number"
+        },
+        {
+          "description": {
+            "current": "Masked: The 10 digit phone number",
+            "generated": null
+          },
+          "name": "phone_number__msk"
+        },
+        {
+          "description": {
+            "current": "Type of phone number (Home, Mobile, etc.)",
+            "generated": null
+          },
+          "name": "phone_number_type_code"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "eco_veh_ord_transaction_consl_pii_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Order or Cart Identifier",
+            "generated": null
+          },
+          "name": "order_code"
+        },
+        {
+          "description": {
+            "current": "Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id"
+        },
+        {
+          "description": {
+            "current": "Masked: Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id__msk"
+        },
+        {
+          "description": {
+            "current": "Customer GUID, links to acc_online_profile_guest_vw",
+            "generated": null
+          },
+          "name": "uid"
+        },
+        {
+          "description": {
+            "current": "Masked: Customer GUID",
+            "generated": null
+          },
+          "name": "uid__msk"
+        },
+        {
+          "description": {
+            "current": "Order Status",
+            "generated": null
+          },
+          "name": "status"
+        },
+        {
+          "description": {
+            "current": "Order Created timestamp",
+            "generated": null
+          },
+          "name": "created_utc_timestamp"
+        },
+        {
+          "description": {
+            "current": "Total price with addons",
+            "generated": null
+          },
+          "name": "total_price_with_addons"
+        },
+        {
+          "description": {
+            "current": "Journey Type",
+            "generated": null
+          },
+          "name": "journey_type"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "eco_veh_ord_transaction_hist_pii_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Order or Cart Identifier, links to current order",
+            "generated": null
+          },
+          "name": "order_code"
+        },
+        {
+          "description": {
+            "current": "timestamp of the record version",
+            "generated": null
+          },
+          "name": "last_modified_utc_timestamp"
+        },
+        {
+          "description": {
+            "current": "Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id"
+        },
+        {
+          "description": {
+            "current": "Masked: Links to con_consumer_v001_vw",
+            "generated": null
+          },
+          "name": "consumer_id__msk"
+        },
+        {
+          "description": {
+            "current": "Order Status at that point in time",
+            "generated": null
+          },
+          "name": "status"
+        },
+        {
+          "description": {
+            "current": "Order Event Type that triggered the history record",
+            "generated": null
+          },
+          "name": "event_type"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_wers_consl_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "eco_veh_ord_wers_consl_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Links to eco_veh_ord_transaction_consl_pii_vw",
+            "generated": null
+          },
+          "name": "order_code"
+        },
+        {
+          "description": {
+            "current": "WERS Feature Code",
+            "generated": null
+          },
+          "name": "wers_feature_code"
+        },
+        {
+          "description": {
+            "current": "WERS Feature Description",
+            "generated": null
+          },
+          "name": "wers_feature_description"
+        },
+        {
+          "description": {
+            "current": "WERS Category",
+            "generated": null
+          },
+          "name": "wers_category"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_protection_plan_consl_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "eco_veh_ord_protection_plan_consl_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Links to eco_veh_ord_transaction_consl_pii_vw",
+            "generated": null
+          },
+          "name": "order_code"
+        },
+        {
+          "description": {
+            "current": "Protection Plan Code",
+            "generated": null
+          },
+          "name": "plan_code"
+        },
+        {
+          "description": {
+            "current": "Protection Plan Name",
+            "generated": null
+          },
+          "name": "plan_name"
+        },
+        {
+          "description": {
+            "current": "Protection Plan Type",
+            "generated": null
+          },
+          "name": "plan_type"
+        },
+        {
+          "description": {
+            "current": "Protection Plan Price",
+            "generated": null
+          },
+          "name": "dealer_selling_price"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_core_fdp_dmc_vw",
+      "name": "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw",
+      "project_id": "prj-dfdm-10-cdm-p-0010",
+      "table_id": "eco_veh_ord_tradein_hist_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Links to eco_veh_ord_transaction_hist_pii_vw",
+            "generated": null
+          },
+          "name": "order_code"
+        },
+        {
+          "description": {
+            "current": "Appraisal ID",
+            "generated": null
+          },
+          "name": "appraisal_id"
+        },
+        {
+          "description": {
+            "current": "Make of the trade-in vehicle",
+            "generated": null
+          },
+          "name": "make"
+        },
+        {
+          "description": {
+            "current": "Model of the trade-in vehicle",
+            "generated": null
+          },
+          "name": "model"
+        },
+        {
+          "description": {
+            "current": "Year of the trade-in vehicle",
+            "generated": null
+          },
+          "name": "year"
+        },
+        {
+          "description": {
+            "current": "Appraisal Amount",
+            "generated": null
+          },
+          "name": "appraisal_amt"
+        }
+      ]
+    },
+    {
+      "dataset_id": "bq_cdm_gtm_fdp_dmc_vw",
+      "name": "prj-dfdm-46-dpdm-p-46.bq_cdm_gtm_fdp_dmc_vw.gtm_sls_calendar_vw",
+      "project_id": "prj-dfdm-46-dpdm-p-46",
+      "table_id": "gtm_sls_calendar_vw",
+      "type": "bigquery",
+      "columns": [
+        {
+          "description": {
+            "current": "Calendar date",
+            "generated": null
+          },
+          "name": "process_date"
+        },
+        {
+          "description": {
+            "current": "Country code for regional calendars",
+            "generated": null
+          },
+          "name": "country_code"
+        },
+        {
+          "description": {
+            "current": "Day of the week",
+            "generated": null
+          },
+          "name": "day_of_week_code"
+        },
+        {
+          "description": {
+            "current": "Indicates month end",
+            "generated": null
+          },
+          "name": "month_end_flag"
+        },
+        {
+          "description": {
+            "current": "Cumulative selling days in the year",
+            "generated": null
+          },
+          "name": "sell_days_cytd"
+        }
+      ]
+    }
+  ],
+  "user_email": "user@example.com",
+  "supplemental_data": "Q1. What is the number of gross orders in the month of October 2025?\n\nRule 1: Gross Order Count for October 2025\n\nSELECT COUNT(1) \nFROM prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw\nWHERE order_est_date >= '2025-10-01' \n  AND order_est_date < '2025-10-31' \n  AND INITCAP(journey_type) IN ('Model-E', 'Blue') \n  AND INITCAP(order_type) IN ('Order')\n\nRule 1A: Net Orders (Derived Metric)\n\nSELECT COUNT(1) \nFROM prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw\nWHERE order_est_date >= '2025-10-01' \n  AND order_est_date < '2025-10-31' \n  AND INITCAP(journey_type) IN ('Model-E', 'Blue') \n  AND INITCAP(order_type) IN ('Order') \n  AND status NOT IN (\n    'RESERVATION_CANCELLED', \n    'DEALER_CANCELLED', \n    'ORDER_CANCELLED', \n    'CONTRACT_CANCELLED', \n    'CONTRACT_CANCEL_REQUESTED', \n    'CONTRACT_CANCEL_REQUEST_FAILED'\n  )\n\nRule 1B: Order Completion Outcomes\n- Rule Definition: When a customer places a vehicle order, three potential outcomes exist:\n  1. Order Completion: Signifies a confirmed vehicle purchase (order fulfilled)\n  2. Order Cancellation: Customer decides not to complete a purchase (status IN cancellation list)\n  3. Other Scenarios: May appear as fulfilled in system but not actual purchases (requires additional validation)\n- Purpose: Accurately determine the total number of actual vehicle purchases by distinguishing between genuinely completed orders and other scenarios\n- Business Impact: Essential for accurate sales conversion metrics and revenue forecasting\n\nQ2. How can we select all orders from the system where Journey_type is filtered for specific values and the order type is 'Order' (excluding cart information)? Additionally, how do we filter for ICE (Internal Combustion Engine) types and extract VIN information?\n\nRule 2: Order Filtering by Journey Type and Engine Type\n- Rule Definition: Filter orders to identify specific order types and engine configurations\n- Data Source: prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw\n- VIN Data Reference: eco_veh_ord_wers_consl_vw table\n- Filter Criteria:\n  - Journey Type: journey_type IN ('Model-E', 'Blue')\n  - Order Type: order_type = 'Order' (excludes cart information)\n  - Engine Type: 'Blue' indicates ICE (Internal Combustion Engine) types for US\n  - Date Field: order_est_date\n- Business Purpose: Enable targeted order analysis for specific configurations and customer journey patterns"
+}

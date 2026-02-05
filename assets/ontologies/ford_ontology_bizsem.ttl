@@ -1,0 +1,320 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford_biz: <http://ford.com/biz/ontology/> .
+
+ford_biz:BusinessSemanticOntology rdf:type owl:Ontology ;
+    rdfs:label "Ford Business Semantic Ontology" ;
+    rdfs:comment "A comprehensive business semantic ontology for Ford's enterprise concepts, properties, and rules." .
+
+#
+# Business Concept Classes
+#
+ford_biz:Customer rdf:type owl:Class ;
+    rdfs:label "Customer" ;
+    rdfs:comment "Represents an individual or organization that purchases goods or services." .
+
+ford_biz:Account rdf:type owl:Class ;
+    rdfs:label "Account" ;
+    rdfs:comment "Represents a financial or service account associated with a customer." .
+
+ford_biz:Vehicle rdf:type owl:Class ;
+    rdfs:label "Vehicle" ;
+    rdfs:comment "Represents an automobile or other mode of transport manufactured or sold." .
+
+ford_biz:Order rdf:type owl:Class ;
+    rdfs:label "Order" ;
+    rdfs:comment "Represents a request for goods or services made by a customer." .
+
+ford_biz:Product rdf:type owl:Class ;
+    rdfs:label "Product" ;
+    rdfs:comment "Represents a tangible item or service offered for sale." .
+
+ford_biz:Address rdf:type owl:Class ;
+    rdfs:label "Address" ;
+    rdfs:comment "Represents a physical location." .
+
+ford_biz:Payment rdf:type owl:Class ;
+    rdfs:label "Payment" ;
+    rdfs:comment "Represents a monetary transaction for goods or services." .
+
+ford_biz:Dealership rdf:type owl:Class ;
+    rdfs:label "Dealership" ;
+    rdfs:comment "Represents a location where vehicles are sold and serviced." .
+
+#
+# Business Properties (Datatype Properties)
+#
+ford_biz:hasCustomerId rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Customer ID" ;
+    rdfs:comment "The unique identifier for a customer." .
+
+ford_biz:hasCustomerName rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Customer Name" ;
+    rdfs:comment "The full name of the customer." .
+
+ford_biz:hasEmail rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Email" ;
+    rdfs:comment "The email address of the customer." .
+
+ford_biz:hasPhoneNumber rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Phone Number" ;
+    rdfs:comment "The phone number of the customer." .
+
+ford_biz:hasAccountNumber rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Account ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Account Number" ;
+    rdfs:comment "The unique identifier for an account." .
+
+ford_biz:hasAccountBalance rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Account ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "has Account Balance" ;
+    rdfs:comment "The current monetary balance of an account." .
+
+ford_biz:hasVIN rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range xsd:string ;
+    rdfs:label "has VIN" ;
+    rdfs:comment "The Vehicle Identification Number, a unique code." .
+
+ford_biz:hasMake rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Make" ;
+    rdfs:comment "The manufacturer of the vehicle (e.g., Ford)." .
+
+ford_biz:hasModel rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Model" ;
+    rdfs:comment "The model name of the vehicle (e.g., F-150)." .
+
+ford_biz:hasYear rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "has Year" ;
+    rdfs:comment "The manufacturing year of the vehicle." .
+
+ford_biz:hasOrderId rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Order ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Order ID" ;
+    rdfs:comment "The unique identifier for an order." .
+
+ford_biz:hasOrderDate rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Order ;
+    rdfs:range xsd:dateTime ;
+    rdfs:label "has Order Date" ;
+    rdfs:comment "The date and time when the order was placed." .
+
+ford_biz:hasOrderStatus rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Order ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Order Status" ;
+    rdfs:comment "The current status of the order (e.g., 'Pending', 'Shipped', 'Delivered')." .
+
+ford_biz:hasProductId rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Product ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Product ID" ;
+    rdfs:comment "The unique identifier for a product." .
+
+ford_biz:hasProductName rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Product ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Product Name" ;
+    rdfs:comment "The name of the product." .
+
+ford_biz:hasProductPrice rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Product ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "has Product Price" ;
+    rdfs:comment "The price of the product." .
+
+ford_biz:hasStreet rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Address ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Street" ;
+    rdfs:comment "The street name and number of the address." .
+
+ford_biz:hasCity rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Address ;
+    rdfs:range xsd:string ;
+    rdfs:label "has City" ;
+    rdfs:comment "The city of the address." .
+
+ford_biz:hasState rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Address ;
+    rdfs:range xsd:string ;
+    rdfs:label "has State" ;
+    rdfs:comment "The state or province of the address." .
+
+ford_biz:hasPostalCode rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Address ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Postal Code" ;
+    rdfs:comment "The postal or zip code of the address." .
+
+ford_biz:hasCountry rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Address ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Country" ;
+    rdfs:comment "The country of the address." .
+
+ford_biz:hasPaymentId rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Payment ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Payment ID" ;
+    rdfs:comment "The unique identifier for a payment transaction." .
+
+ford_biz:hasPaymentAmount rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Payment ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "has Payment Amount" ;
+    rdfs:comment "The total amount of the payment." .
+
+ford_biz:hasPaymentDate rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Payment ;
+    rdfs:range xsd:dateTime ;
+    rdfs:label "has Payment Date" ;
+    rdfs:comment "The date and time when the payment was made." .
+
+ford_biz:hasDealershipId rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Dealership ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Dealership ID" ;
+    rdfs:comment "The unique identifier for a dealership." .
+
+ford_biz:hasDealershipName rdf:type owl:DatatypeProperty ;
+    rdfs:domain ford_biz:Dealership ;
+    rdfs:range xsd:string ;
+    rdfs:label "has Dealership Name" ;
+    rdfs:comment "The official name of the dealership." .
+
+#
+# Business Properties (Object Properties)
+#
+ford_biz:hasAccount rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:Account ;
+    rdfs:label "has Account" ;
+    rdfs:comment "Relates a customer to their associated accounts." .
+
+ford_biz:ownsVehicle rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:Vehicle ;
+    rdfs:label "owns Vehicle" ;
+    rdfs:comment "Relates a customer to a vehicle they own." .
+
+ford_biz:placedOrder rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:Order ;
+    rdfs:label "placed Order" ;
+    rdfs:comment "Relates a customer to an order they placed." .
+
+ford_biz:containsProduct rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Order ;
+    rdfs:range ford_biz:Product ;
+    rdfs:label "contains Product" ;
+    rdfs:comment "Relates an order to the products it includes." .
+
+ford_biz:hasAddress rdf:type owl:ObjectProperty ;
+    rdfs:domain owl:Thing ; # Can be Customer, Dealership, etc.
+    rdfs:range ford_biz:Address ;
+    rdfs:label "has Address" ;
+    rdfs:comment "Relates an entity (e.g., Customer, Dealership) to its physical address." .
+
+ford_biz:madePayment rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:Payment ;
+    rdfs:label "made Payment" ;
+    rdfs:comment "Relates a customer to a payment they made." .
+
+ford_biz:receivesPayment rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Order ;
+    rdfs:range ford_biz:Payment ;
+    rdfs:label "receives Payment" ;
+    rdfs:comment "Relates an order to a payment received for it." .
+
+ford_biz:soldBy rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range ford_biz:Dealership ;
+    rdfs:label "sold By" ;
+    rdfs:comment "Relates a vehicle to the dealership that sold it." .
+
+ford_biz:servicesVehicle rdf:type owl:ObjectProperty ;
+    rdfs:domain ford_biz:Dealership ;
+    rdfs:range ford_biz:Vehicle ;
+    rdfs:label "services Vehicle" ;
+    rdfs:comment "Relates a dealership to a vehicle it services." .
+
+#
+# Business Rules (as OWL restrictions)
+#
+# Rule: A Customer must have a Customer ID.
+ford_biz:Customer rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:hasCustomerId ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Customer must have at least one Customer ID."
+] .
+
+# Rule: A Vehicle must have a VIN.
+ford_biz:Vehicle rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:hasVIN ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Vehicle must have at least one VIN."
+] .
+
+# Rule: An Order must have an Order ID.
+ford_biz:Order rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:hasOrderId ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Order must have at least one Order ID."
+] .
+
+# Rule: An Order must contain at least one Product.
+ford_biz:Order rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:containsProduct ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Order must contain at least one Product."
+] .
+
+# Rule: A Customer must have an Email (e.g., for contact).
+ford_biz:Customer rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:hasEmail ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Customer must have at least one Email address."
+] .
+
+# Rule: A Customer can have multiple Accounts (optional).
+ford_biz:Customer rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:hasAccount ;
+    owl:minCardinality "0"^^xsd:nonNegativeInteger ;
+    owl:maxCardinality "unlimited" ; # Or some practical max if known
+    rdfs:comment "A Customer can have zero or more Accounts."
+] .
+
+# Rule: A Vehicle is sold by exactly one Dealership.
+ford_biz:Vehicle rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:soldBy ;
+    owl:cardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Vehicle must be sold by exactly one Dealership."
+] .

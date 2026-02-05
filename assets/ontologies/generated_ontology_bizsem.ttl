@@ -1,0 +1,137 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ford_biz: <http://www.example.com/ford_biz#> .
+
+ford_biz:BusinessSemantics rdf:type owl:Ontology ;
+    rdfs:label "Ford Business Semantics Ontology" ;
+    rdfs:comment "This ontology defines core business concepts, properties, and rules for a generic automotive sales and service domain, based on typical Ford business operations." ;
+    owl:versionIRI <http://www.example.com/ford_biz/v1.0> ;
+    owl:versionInfo "v1.0" .
+
+# Business Concept Classes
+ford_biz:Customer rdf:type owl:Class ;
+    rdfs:label "Customer" ;
+    rdfs:comment "Represents an individual or entity that purchases or uses Ford products and services." .
+
+ford_biz:Vehicle rdf:type owl:Class ;
+    rdfs:label "Vehicle" ;
+    rdfs:comment "Represents an automotive product, such as a car, truck, or SUV, identified by a unique VIN." .
+
+ford_biz:Dealership rdf:type owl:Class ;
+    rdfs:label "Dealership" ;
+    rdfs:comment "Represents an authorized sales and service location for Ford vehicles." .
+
+ford_biz:Order rdf:type owl:Class ;
+    rdfs:label "Order" ;
+    rdfs:comment "Represents a transaction for the purchase of one or more vehicles or services." .
+
+ford_biz:Employee rdf:type owl:Class ;
+    rdfs:label "Employee" ;
+    rdfs:comment "Represents an individual employed by a Dealership or Ford Motor Company." .
+
+# Business Properties (DatatypeProperty)
+ford_biz:hasName rdf:type owl:DatatypeProperty ;
+    rdfs:label "has name" ;
+    rdfs:comment "The name of a person or entity." ;
+    rdfs:domain rdfs:Resource ; # Can be used by Customer, Dealership, Employee
+    rdfs:range xsd:string .
+
+ford_biz:hasCustomerID rdf:type owl:DatatypeProperty ;
+    rdfs:label "has customer ID" ;
+    rdfs:comment "A unique identifier for a customer." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range xsd:string .
+
+ford_biz:hasVIN rdf:type owl:DatatypeProperty ;
+    rdfs:label "has VIN" ;
+    rdfs:comment "The Vehicle Identification Number, a unique identifier for a specific vehicle." ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range xsd:string .
+
+ford_biz:hasModel rdf:type owl:DatatypeProperty ;
+    rdfs:label "has model" ;
+    rdfs:comment "The specific model of the vehicle (e.g., 'F-150', 'Mustang', 'Explorer')." ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range xsd:string .
+
+ford_biz:hasPrice rdf:type owl:DatatypeProperty ;
+    rdfs:label "has price" ;
+    rdfs:comment "The monetary value of a vehicle or an order." ;
+    rdfs:domain [ owl:unionOf ( ford_biz:Vehicle ford_biz:Order ) ] ;
+    rdfs:range xsd:decimal .
+
+ford_biz:hasOrderDate rdf:type owl:DatatypeProperty ;
+    rdfs:label "has order date" ;
+    rdfs:comment "The date when an order was placed." ;
+    rdfs:domain ford_biz:Order ;
+    rdfs:range xsd:date .
+
+ford_biz:hasEmployeeID rdf:type owl:DatatypeProperty ;
+    rdfs:label "has employee ID" ;
+    rdfs:comment "A unique identifier for an employee." ;
+    rdfs:domain ford_biz:Employee ;
+    rdfs:range xsd:string .
+
+# Business Properties (ObjectProperty)
+ford_biz:placesOrder rdf:type owl:ObjectProperty ;
+    rdfs:label "places order" ;
+    rdfs:comment "Indicates that a Customer places an Order." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:Order .
+
+ford_biz:includesVehicle rdf:type owl:ObjectProperty ;
+    rdfs:label "includes vehicle" ;
+    rdfs:comment "Indicates that an Order includes a specific Vehicle." ;
+    rdfs:domain ford_biz:Order ;
+    rdfs:range ford_biz:Vehicle .
+
+ford_biz:soldBy rdf:type owl:ObjectProperty ;
+    rdfs:label "sold by" ;
+    rdfs:comment "Indicates the Dealership responsible for selling a Vehicle." ;
+    rdfs:domain ford_biz:Vehicle ;
+    rdfs:range ford_biz:Dealership .
+
+ford_biz:worksAt rdf:type owl:ObjectProperty ;
+    rdfs:label "works at" ;
+    rdfs:comment "Indicates the Dealership where an Employee works." ;
+    rdfs:domain ford_biz:Employee ;
+    rdfs:range ford_biz:Dealership .
+
+ford_biz:handlesOrder rdf:type owl:ObjectProperty ;
+    rdfs:label "handles order" ;
+    rdfs:comment "Indicates the Employee who manages or processes an Order." ;
+    rdfs:domain ford_biz:Employee ;
+    rdfs:range ford_biz:Order .
+
+ford_biz:associatedWith rdf:type owl:ObjectProperty ;
+    rdfs:label "associated with" ;
+    rdfs:comment "Links a Customer to a Dealership they frequently interact with." ;
+    rdfs:domain ford_biz:Customer ;
+    rdfs:range ford_biz:Dealership .
+
+# Business Rules (as OWL restrictions)
+# Rule: A Vehicle must have exactly one VIN.
+ford_biz:Vehicle rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:hasVIN ;
+    owl:cardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Vehicle must have exactly one VIN."
+] .
+
+# Rule: An Order must be placed by at least one Customer.
+ford_biz:Order rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:placesOrder ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Order must be placed by at least one Customer."
+] .
+
+# Rule: An Order must include at least one Vehicle.
+ford_biz:Order rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty ford_biz:includesVehicle ;
+    owl:minCardinality "1"^^xsd:nonNegativeInteger ;
+    rdfs:comment "Every Order must include at least one Vehicle."
+] .

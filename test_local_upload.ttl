@@ -1,0 +1,64 @@
+@prefix : <http://example.org/test#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Ontology Declaration
+<http://example.org/test> a owl:Ontology ;
+    rdfs:label "Test Ontology for Local Upload"@en ;
+    rdfs:comment "A simple test ontology to verify local file upload functionality"@en .
+
+# Classes
+:Person a owl:Class ;
+    rdfs:label "Person"@en ;
+    rdfs:comment "A human being"@en .
+
+:Organization a owl:Class ;
+    rdfs:label "Organization"@en ;
+    rdfs:comment "An organized body of people with a particular purpose"@en .
+
+:Product a owl:Class ;
+    rdfs:label "Product"@en ;
+    rdfs:comment "Something that is manufactured or produced"@en .
+
+# Object Properties
+:worksFor a owl:ObjectProperty ;
+    rdfs:label "works for"@en ;
+    rdfs:domain :Person ;
+    rdfs:range :Organization .
+
+:produces a owl:ObjectProperty ;
+    rdfs:label "produces"@en ;
+    rdfs:domain :Organization ;
+    rdfs:range :Product .
+
+# Data Properties
+:hasName a owl:DatatypeProperty ;
+    rdfs:label "has name"@en ;
+    rdfs:domain :Person ;
+    rdfs:range xsd:string .
+
+:hasAge a owl:DatatypeProperty ;
+    rdfs:label "has age"@en ;
+    rdfs:domain :Person ;
+    rdfs:range xsd:integer .
+
+:foundedYear a owl:DatatypeProperty ;
+    rdfs:label "founded year"@en ;
+    rdfs:domain :Organization ;
+    rdfs:range xsd:integer .
+
+# Individuals
+:JohnDoe a :Person ;
+    :hasName "John Doe" ;
+    :hasAge 30 ;
+    :worksFor :AcmeCorp .
+
+:AcmeCorp a :Organization ;
+    :hasName "Acme Corporation" ;
+    :foundedYear 1990 ;
+    :produces :Widget .
+
+:Widget a :Product ;
+    rdfs:label "Widget"@en .

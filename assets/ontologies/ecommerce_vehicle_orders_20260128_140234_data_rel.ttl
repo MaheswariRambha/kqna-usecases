@@ -1,0 +1,1087 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ford: <http://ford.com/ontology/platformecommerce_vehicle_orders#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://ford.com/ontology/platformecommerce_vehicle_orders> a owl:Ontology ;
+    dcterms:created "2026-01-28T14:02:34.903697"^^xsd:dateTime ;
+    dcterms:creator "Ford Motor Company - Ontology Generator" ;
+    dcterms:description "Auto-generated ontology for Ecommerce Vehicle Orders"@en ;
+    dcterms:license <https://ford.com/ontology/license> ;
+    dcterms:publisher "Ford Motor Company" ;
+    dcterms:title "Ecommerce Vehicle Orders Ontology"@en ;
+    owl:versionInfo "1.0.0" ;
+    prov:wasGeneratedBy "user@example.com" .
+
+ford:accountEmailAddress a owl:DatatypeProperty ;
+    rdfs:label "Account Email Address"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.account_email_address"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Email address of the user"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Account Email Address."@en .
+
+ford:accountEmailAddressMsk a owl:DatatypeProperty ;
+    rdfs:label "Account Email Address Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.account_email_address__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: Email address of the user"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Account Email Address Msk."@en .
+
+ford:acquisitionDate a owl:DatatypeProperty ;
+    rdfs:label "Acquisition Date"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.acquisition_date"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "date of vehicle acquisition"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:date ;
+    skos:definition "Acquisition Date."@en .
+
+ford:appraisalAmt a owl:DatatypeProperty ;
+    rdfs:label "Appraisal Amt"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw.appraisal_amt"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Appraisal Amount"@en ;
+    rdfs:domain ford:EcoVehOrdTradeinHistVw ;
+    rdfs:range xsd:decimal ;
+    skos:definition "Appraisal Amt."@en .
+
+ford:appraisalId a owl:DatatypeProperty ;
+    rdfs:label "Appraisal Id"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw.appraisal_id"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Appraisal ID"@en ;
+    rdfs:domain ford:EcoVehOrdTradeinHistVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Appraisal Id."@en .
+
+ford:consumerAddressLine1Msk a owl:DatatypeProperty ;
+    rdfs:label "Consumer Address Line 1 Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.consumer_address_line_1__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: Consumer 1st Line Address"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:string ;
+    skos:definition "Consumer Address Line 1 Msk."@en .
+
+ford:consumerId a owl:DatatypeProperty ;
+    rdfs:label "Consumer Id"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.consumer_id"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw.consumer_id"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_phone_vw.consumer_id"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.consumer_id"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.consumer_id"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw.consumer_id"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.consumer_id"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Links to con_consumer_v001_vw"@en,
+        "Unique system generated number for a Consumer"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw,
+        ford:CnsConsumerEmailVw,
+        ford:CnsConsumerPhoneVw,
+        ford:ConConsumerV001Vw,
+        ford:EcoVehOrdTransactionConslPiiVw,
+        ford:EcoVehOrdTransactionHistPiiVw,
+        ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Consumer Id."@en .
+
+ford:consumerIdMsk a owl:DatatypeProperty ;
+    rdfs:label "Consumer Id Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.consumer_id__msk"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw.consumer_id__msk"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_phone_vw.consumer_id__msk"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.consumer_id__msk"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.consumer_id__msk"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw.consumer_id__msk"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.consumer_id__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: Links to con_consumer_v001_vw"@en,
+        "Masked: Unique system generated number for a Consumer"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw,
+        ford:CnsConsumerEmailVw,
+        ford:CnsConsumerPhoneVw,
+        ford:ConConsumerV001Vw,
+        ford:EcoVehOrdTransactionConslPiiVw,
+        ford:EcoVehOrdTransactionHistPiiVw,
+        ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Consumer Id Msk."@en .
+
+ford:consumerStatus a owl:DatatypeProperty ;
+    rdfs:label "Consumer Status"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.consumer_status"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Description of the consumer status code (Customer, Prospect)"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:boolean ;
+    skos:definition "Consumer Status."@en .
+
+ford:consumerType a owl:DatatypeProperty ;
+    rdfs:label "Consumer Type"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.consumer_type"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Description of the consumer type code (Individual/Business)"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:string ;
+    skos:definition "Consumer Type."@en .
+
+ford:contributionMargin a owl:DatatypeProperty ;
+    rdfs:label "Contribution Margin"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.contribution_margin"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Net revenue less costs"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Contribution Margin."@en .
+
+ford:countryCode a owl:DatatypeProperty ;
+    rdfs:label "Country Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-46-dpdm-p-46.bq_cdm_gtm_fdp_dmc_vw.gtm_sls_calendar_vw.country_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_gtm_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Country code for regional calendars"@en ;
+    rdfs:domain ford:GtmSlsCalendarVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Country Code."@en .
+
+ford:countryCodeMsk a owl:DatatypeProperty ;
+    rdfs:label "Country Code Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.country_code__msk"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.country_code__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column country_code__msk from table con_consumer_v001_vw."@en,
+        "Column country_code__msk from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:ConConsumerV001Vw,
+        ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Country Code Msk."@en .
+
+ford:createDate a owl:DatatypeProperty ;
+    rdfs:label "Create Date"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.create_date"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column create_date from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:date ;
+    skos:definition "Create Date."@en .
+
+ford:createdUtcTimestamp a owl:DatatypeProperty ;
+    rdfs:label "Created Utc Timestamp"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.created_utc_timestamp"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Order Created timestamp"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionConslPiiVw ;
+    rdfs:range xsd:dateTime ;
+    skos:definition "Created Utc Timestamp."@en .
+
+ford:dayOfWeekCode a owl:DatatypeProperty ;
+    rdfs:label "Day Of Week Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-46-dpdm-p-46.bq_cdm_gtm_fdp_dmc_vw.gtm_sls_calendar_vw.day_of_week_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_gtm_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Day of the week"@en ;
+    rdfs:domain ford:GtmSlsCalendarVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Day Of Week Code."@en .
+
+ford:dealerReportedSaleDate a owl:DatatypeProperty ;
+    rdfs:label "Dealer Reported Sale Date"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.dealer_reported_sale_date"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column dealer_reported_sale_date from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:date ;
+    skos:definition "Dealer Reported Sale Date."@en .
+
+ford:dealerSellingPrice a owl:DatatypeProperty ;
+    rdfs:label "Dealer Selling Price"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_protection_plan_consl_vw.dealer_selling_price"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Protection Plan Price"@en ;
+    rdfs:domain ford:EcoVehOrdProtectionPlanConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Dealer Selling Price."@en .
+
+ford:dfgdiaIso3CountryStdCnty a owl:DatatypeProperty ;
+    rdfs:label "Dfgdia Iso3 Country Std Cnty"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw._dfgdia_iso3_country_std_cnty"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column _dfgdia_iso3_country_std_cnty from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Dfgdia Iso3 Country Std Cnty."@en .
+
+ford:disposalDate a owl:DatatypeProperty ;
+    rdfs:label "Disposal Date"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.disposal_date"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "date of vehicle disposal"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:date ;
+    skos:definition "Disposal Date."@en .
+
+ford:disposalFlag a owl:DatatypeProperty ;
+    rdfs:label "Disposal Flag"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.disposal_flag"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Indicates if a vehicle has been disposed (Y/N)"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:boolean ;
+    skos:definition "Disposal Flag."@en .
+
+ford:disposalTypeCode a owl:DatatypeProperty ;
+    rdfs:label "Disposal Type Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.disposal_type_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column disposal_type_code from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Disposal Type Code."@en .
+
+ford:emailAddress a owl:DatatypeProperty ;
+    rdfs:label "Email Address"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw.email_address"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Consumer's email address"@en ;
+    rdfs:domain ford:CnsConsumerEmailVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Email Address."@en .
+
+ford:emailAddressMsk a owl:DatatypeProperty ;
+    rdfs:label "Email Address Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw.email_address__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: Consumer's email address"@en ;
+    rdfs:domain ford:CnsConsumerEmailVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Email Address Msk."@en .
+
+ford:emailSeqNumber a owl:DatatypeProperty ;
+    rdfs:label "Email Seq Number"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw.email_seq_number"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Sequential number for multiple emails"@en ;
+    rdfs:domain ford:CnsConsumerEmailVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Email Seq Number."@en .
+
+ford:emailStatusCode a owl:DatatypeProperty ;
+    rdfs:label "Email Status Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw.email_status_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Status of the email address (valid/invalid)"@en ;
+    rdfs:domain ford:CnsConsumerEmailVw ;
+    rdfs:range xsd:boolean ;
+    skos:definition "Email Status Code."@en .
+
+ford:eventType a owl:DatatypeProperty ;
+    rdfs:label "Event Type"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw.event_type"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Order Event Type that triggered the history record"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionHistPiiVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Event Type."@en .
+
+ford:firstName a owl:DatatypeProperty ;
+    rdfs:label "First Name"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.first_name"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "First Name of User"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw ;
+    rdfs:range xsd:string ;
+    skos:definition "First Name."@en .
+
+ford:firstNameMsk a owl:DatatypeProperty ;
+    rdfs:label "First Name Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.first_name__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: First Name of User"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw ;
+    rdfs:range xsd:string ;
+    skos:definition "First Name Msk."@en .
+
+ford:grossRevenue a owl:DatatypeProperty ;
+    rdfs:label "Gross Revenue"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.gross_revenue"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Gross revenue from vehicle sale"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Gross Revenue."@en .
+
+ford:individualBirthDate a owl:DatatypeProperty ;
+    rdfs:label "Individual Birth Date"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.individual_birth_date"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "date consumer was born"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:date ;
+    skos:definition "Individual Birth Date."@en .
+
+ford:individualBirthDateMsk a owl:DatatypeProperty ;
+    rdfs:label "Individual Birth Date Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.individual_birth_date__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: date consumer was born"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:date ;
+    skos:definition "Individual Birth Date Msk."@en .
+
+ford:individualFirstName a owl:DatatypeProperty ;
+    rdfs:label "Individual First Name"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.individual_first_name"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "First Name of the INDIVIDUAL-type consumer"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:string ;
+    skos:definition "Individual First Name."@en .
+
+ford:individualFirstNameMsk a owl:DatatypeProperty ;
+    rdfs:label "Individual First Name Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.individual_first_name__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: First Name of the INDIVIDUAL-type consumer"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:string ;
+    skos:definition "Individual First Name Msk."@en .
+
+ford:individualLastName a owl:DatatypeProperty ;
+    rdfs:label "Individual Last Name"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.individual_last_name"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Surname of INDIVIDUAL-type consumer"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:string ;
+    skos:definition "Individual Last Name."@en .
+
+ford:individualLastNameMsk a owl:DatatypeProperty ;
+    rdfs:label "Individual Last Name Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw.individual_last_name__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: Surname of INDIVIDUAL-type consumer"@en ;
+    rdfs:domain ford:ConConsumerV001Vw ;
+    rdfs:range xsd:string ;
+    skos:definition "Individual Last Name Msk."@en .
+
+ford:journeyType a owl:DatatypeProperty ;
+    rdfs:label "Journey Type"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.journey_type"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Journey Type"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionConslPiiVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Journey Type."@en .
+
+ford:lastModifiedUtcTimestamp a owl:DatatypeProperty ;
+    rdfs:label "Last Modified Utc Timestamp"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw.last_modified_utc_timestamp"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "timestamp of the record version"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionHistPiiVw ;
+    rdfs:range xsd:dateTime ;
+    skos:definition "Last Modified Utc Timestamp."@en .
+
+ford:lastName a owl:DatatypeProperty ;
+    rdfs:label "Last Name"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.last_name"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Last name of User"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Last Name."@en .
+
+ford:lastNameMsk a owl:DatatypeProperty ;
+    rdfs:label "Last Name Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.last_name__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: Last name of User"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Last Name Msk."@en .
+
+ford:make a owl:DatatypeProperty ;
+    rdfs:label "Make"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw.make"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Make of the trade-in vehicle"@en ;
+    rdfs:domain ford:EcoVehOrdTradeinHistVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Make."@en .
+
+ford:model a owl:DatatypeProperty ;
+    rdfs:label "Model"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw.model"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Model of the trade-in vehicle"@en ;
+    rdfs:domain ford:EcoVehOrdTradeinHistVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Model."@en .
+
+ford:monthEndFlag a owl:DatatypeProperty ;
+    rdfs:label "Month End Flag"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-46-dpdm-p-46.bq_cdm_gtm_fdp_dmc_vw.gtm_sls_calendar_vw.month_end_flag"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_gtm_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Indicates month end"@en ;
+    rdfs:domain ford:GtmSlsCalendarVw ;
+    rdfs:range xsd:boolean ;
+    skos:definition "Month End Flag."@en .
+
+ford:netRevenue a owl:DatatypeProperty ;
+    rdfs:label "Net Revenue"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.net_revenue"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column net_revenue from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Net Revenue."@en .
+
+ford:onlineProfileId a owl:DatatypeProperty ;
+    rdfs:label "Online Profile Id"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw.online_profile_id"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Globally Unique Identifier (GUID) for the profile"@en ;
+    rdfs:domain ford:AccOnlineProfileGuestVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Online Profile Id."@en .
+
+ford:orderCode a owl:DatatypeProperty ;
+    rdfs:label "Order Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_protection_plan_consl_vw.order_code"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw.order_code"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.order_code"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw.order_code"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_wers_consl_vw.order_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Links to eco_veh_ord_transaction_consl_pii_vw"@en,
+        "Links to eco_veh_ord_transaction_hist_pii_vw"@en,
+        "Order or Cart Identifier"@en,
+        "Order or Cart Identifier, links to current order"@en ;
+    rdfs:domain ford:EcoVehOrdProtectionPlanConslVw,
+        ford:EcoVehOrdTradeinHistVw,
+        ford:EcoVehOrdTransactionConslPiiVw,
+        ford:EcoVehOrdTransactionHistPiiVw,
+        ford:EcoVehOrdWersConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Order Code."@en .
+
+ford:phoneNumber a owl:DatatypeProperty ;
+    rdfs:label "Phone Number"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_phone_vw.phone_number"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "The 10 digit phone number"@en ;
+    rdfs:domain ford:CnsConsumerPhoneVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Phone Number."@en .
+
+ford:phoneNumberMsk a owl:DatatypeProperty ;
+    rdfs:label "Phone Number Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_phone_vw.phone_number__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: The 10 digit phone number"@en ;
+    rdfs:domain ford:CnsConsumerPhoneVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Phone Number Msk."@en .
+
+ford:phoneNumberTypeCode a owl:DatatypeProperty ;
+    rdfs:label "Phone Number Type Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_phone_vw.phone_number_type_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Type of phone number (Home, Mobile, etc.)"@en ;
+    rdfs:domain ford:CnsConsumerPhoneVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Phone Number Type Code."@en .
+
+ford:planCode a owl:DatatypeProperty ;
+    rdfs:label "Plan Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_protection_plan_consl_vw.plan_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Protection Plan Code"@en ;
+    rdfs:domain ford:EcoVehOrdProtectionPlanConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Plan Code."@en .
+
+ford:planName a owl:DatatypeProperty ;
+    rdfs:label "Plan Name"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_protection_plan_consl_vw.plan_name"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Protection Plan Name"@en ;
+    rdfs:domain ford:EcoVehOrdProtectionPlanConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Plan Name."@en .
+
+ford:planType a owl:DatatypeProperty ;
+    rdfs:label "Plan Type"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_protection_plan_consl_vw.plan_type"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Protection Plan Type"@en ;
+    rdfs:domain ford:EcoVehOrdProtectionPlanConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Plan Type."@en .
+
+ford:processDate a owl:DatatypeProperty ;
+    rdfs:label "Process Date"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-46-dpdm-p-46.bq_cdm_gtm_fdp_dmc_vw.gtm_sls_calendar_vw.process_date"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_gtm_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Calendar date"@en ;
+    rdfs:domain ford:GtmSlsCalendarVw ;
+    rdfs:range xsd:date ;
+    skos:definition "Process Date."@en .
+
+ford:sellDaysCytd a owl:DatatypeProperty ;
+    rdfs:label "Sell Days Cytd"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-46-dpdm-p-46.bq_cdm_gtm_fdp_dmc_vw.gtm_sls_calendar_vw.sell_days_cytd"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_gtm_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Cumulative selling days in the year"@en ;
+    rdfs:domain ford:GtmSlsCalendarVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Sell Days Cytd."@en .
+
+ford:sellingDealerKeyMsk a owl:DatatypeProperty ;
+    rdfs:label "Selling Dealer Key Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.selling_dealer_key__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column selling_dealer_key__msk from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Selling Dealer Key Msk."@en .
+
+ford:status a owl:DatatypeProperty ;
+    rdfs:label "Status"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.status"@en,
+        "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw.status"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Order Status"@en,
+        "Order Status at that point in time"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionConslPiiVw,
+        ford:EcoVehOrdTransactionHistPiiVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Status."@en .
+
+ford:totalPriceWithAddons a owl:DatatypeProperty ;
+    rdfs:label "Total Price With Addons"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.total_price_with_addons"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Total price with addons"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionConslPiiVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Total Price With Addons."@en .
+
+ford:uid a owl:DatatypeProperty ;
+    rdfs:label "Uid"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.uid"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Customer GUID, links to acc_online_profile_guest_vw"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionConslPiiVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Uid."@en .
+
+ford:uidMsk a owl:DatatypeProperty ;
+    rdfs:label "Uid Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw.uid__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: Customer GUID"@en ;
+    rdfs:domain ford:EcoVehOrdTransactionConslPiiVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Uid Msk."@en .
+
+ford:vehicleAssignedDealerKeyMsk a owl:DatatypeProperty ;
+    rdfs:label "Vehicle Assigned Dealer Key Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.vehicle_assigned_dealer_key__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Column vehicle_assigned_dealer_key__msk from table sls_vehicle_ownership_vw."@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Vehicle Assigned Dealer Key Msk."@en .
+
+ford:vehicleOwnershipCycleNumber a owl:DatatypeProperty ;
+    rdfs:label "Vehicle Ownership Cycle Number"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.vehicle_ownership_cycle_number"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "The ownership cycle number for the owner"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:integer ;
+    skos:definition "Vehicle Ownership Cycle Number."@en .
+
+ford:vin a owl:DatatypeProperty ;
+    rdfs:label "Vin"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.vin"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "17 digit Vehicle Identification Number"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Vin."@en .
+
+ford:vinMsk a owl:DatatypeProperty ;
+    rdfs:label "Vin Msk"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw.vin__msk"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Masked: 17 digit Vehicle Identification Number"@en ;
+    rdfs:domain ford:SlsVehicleOwnershipVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Vin Msk."@en .
+
+ford:wersCategory a owl:DatatypeProperty ;
+    rdfs:label "Wers Category"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_wers_consl_vw.wers_category"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "WERS Category"@en ;
+    rdfs:domain ford:EcoVehOrdWersConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Wers Category."@en .
+
+ford:wersFeatureCode a owl:DatatypeProperty ;
+    rdfs:label "Wers Feature Code"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_wers_consl_vw.wers_feature_code"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "WERS Feature Code"@en ;
+    rdfs:domain ford:EcoVehOrdWersConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Wers Feature Code."@en .
+
+ford:wersFeatureDescription a owl:DatatypeProperty ;
+    rdfs:label "Wers Feature Description"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_wers_consl_vw.wers_feature_description"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "WERS Feature Description"@en ;
+    rdfs:domain ford:EcoVehOrdWersConslVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Wers Feature Description."@en .
+
+ford:year a owl:DatatypeProperty ;
+    rdfs:label "Year"@en ;
+    ford:businessOwner "Ford Credit Product Management"@en,
+        "Product Management"@en ;
+    ford:dataClassification "Internal"@en ;
+    ford:mappedFromColumn "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw.year"@en ;
+    ford:privacyClassification "PublicData"@en ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    ford:technicalOwner "Data Engineering Team"@en ;
+    rdfs:comment "Year of the trade-in vehicle"@en ;
+    rdfs:domain ford:EcoVehOrdTradeinHistVw ;
+    rdfs:range xsd:string ;
+    skos:definition "Year."@en .
+
+ford:EcoVehOrdWersConslVw a owl:Class ;
+    rdfs:label "Eco Veh Ord Wers Consl Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_wers_consl_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Eco Veh Ord Wers Consl Vw table."@en .
+
+ford:CnsConsumerPhoneVw a owl:Class ;
+    rdfs:label "Cns Consumer Phone Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_phone_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Cns Consumer Phone Vw table."@en .
+
+ford:EcoVehOrdProtectionPlanConslVw a owl:Class ;
+    rdfs:label "Eco Veh Ord Protection Plan Consl Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_protection_plan_consl_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Eco Veh Ord Protection Plan Consl Vw table."@en .
+
+ford:GtmSlsCalendarVw a owl:Class ;
+    rdfs:label "Gtm Sls Calendar Vw"@en ;
+    ford:datasetId "bq_cdm_gtm_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-46-dpdm-p-46" ;
+    ford:qualifiedName "prj-dfdm-46-dpdm-p-46.bq_cdm_gtm_fdp_dmc_vw.gtm_sls_calendar_vw" ;
+    ford:sourceSystem "bq_cdm_gtm_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Gtm Sls Calendar Vw table."@en .
+
+ford:CnsConsumerEmailVw a owl:Class ;
+    rdfs:label "Cns Consumer Email Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.cns_consumer_email_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Cns Consumer Email Vw table."@en .
+
+ford:EcoVehOrdTradeinHistVw a owl:Class ;
+    rdfs:label "Eco Veh Ord Tradein Hist Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_tradein_hist_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Eco Veh Ord Tradein Hist Vw table."@en .
+
+ford:EcoVehOrdTransactionHistPiiVw a owl:Class ;
+    rdfs:label "Eco Veh Ord Transaction Hist Pii Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_hist_pii_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Eco Veh Ord Transaction Hist Pii Vw table."@en .
+
+ford:AccOnlineProfileGuestVw a owl:Class ;
+    rdfs:label "Acc Online Profile Guest Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.acc_online_profile_guest_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Acc Online Profile Guest Vw table."@en .
+
+ford:EcoVehOrdTransactionConslPiiVw a owl:Class ;
+    rdfs:label "Eco Veh Ord Transaction Consl Pii Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.eco_veh_ord_transaction_consl_pii_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Eco Veh Ord Transaction Consl Pii Vw table."@en .
+
+ford:ConConsumerV001Vw a owl:Class ;
+    rdfs:label "Con Consumer V001 Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.con_consumer_v001_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Con Consumer V001 Vw table."@en .
+
+ford:SlsVehicleOwnershipVw a owl:Class ;
+    rdfs:label "Sls Vehicle Ownership Vw"@en ;
+    ford:datasetId "bq_cdm_core_fdp_dmc_vw" ;
+    ford:projectId "prj-dfdm-10-cdm-p-0010" ;
+    ford:qualifiedName "prj-dfdm-10-cdm-p-0010.bq_cdm_core_fdp_dmc_vw.sls_vehicle_ownership_vw" ;
+    ford:sourceSystem "bq_cdm_core_fdp_dmc_vw"@en ;
+    rdfs:comment "Class representing the Sls Vehicle Ownership Vw table."@en .
+
